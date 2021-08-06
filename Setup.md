@@ -7,8 +7,12 @@
   * [4. Windows Command Line install for Wave](#4-windows-command-line-install-for-wave)
   * [Running Wave from the command line](#running-wave-from-the-command-line)
 
+***
+
 ## 1. Downloading the .exe file
 This section will move through downloading and running the .exe file for wave
+
+***
 
 ## 2. Downloading Wave from Github (for Python install)
 This set up is to be used if the .exe file will not install correctly. If the .exe file is available and can be run please use that.
@@ -27,10 +31,12 @@ Please note Python will already need to be installed on your machine in order to
 - Ideally this will leave all wave files within one folder in the study folder. 
 
 ** At this point wave is ready to be set up using the command line. There are two sets of instructions below.**
-1. pycharm install (link)
+1. pycharm install [click here](https://github.com/Cobine/Wave/wiki/Setup/_edit#3-pycharm-install-for-wave)
 - This software makes it simple to create a virtual environment and navigate through the folders
-2. Widows Command line (link)
+2. Widows Command line [click here](https://github.com/Cobine/Wave/wiki/Setup/_edit#4-windows-command-line-install-for-wave)
 - If no access to pycharm, the similar code can be used to within windows command line.
+
+***
 
 ## 3. Pycharm install for Wave
 This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions (link)
@@ -81,6 +87,7 @@ pip install -r requirements.txt
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
 Move on to (link) for opening Wave.
+***
 
 ## 4. Windows Command Line install for Wave
 
@@ -96,15 +103,22 @@ Move on to (link) for opening Wave.
 **4.3 Create a python virtual environment**
 - In the command window type in **python -m venv env** and press enter
 
-`python -m venv env`
+```python
+python -m venv env
+```
 
 **4.4 Activate the virtual environment**
 - Change directory to the newly created environment folder (env)  
 
-`cd env`
+```
+cd env
+```
+
 - Once in type Scripts\activate to activate the virtual environment
 
-`Scripts\activate`
+```
+Scripts\activate
+```
 
 ![4.3_VirtEnvironment](uploads/dcca61243c18ac65b21160f1e758dbe7/4.3_VirtEnvironment.PNG)
 
@@ -142,16 +156,25 @@ cd ..\env
 Scripts\deactivate
 ```
 
+***
  
 ## Running Wave from the command line
+The instructions below should work if using either Pycharm or Windows Command Line.
+
 **1. As long as everything has been installed, change directory (cd) to the location of the run.py file**
 - If just finished set up, this should be the same folder that you are already in as the run.py file is in the same folder as the requirements.txt
 
-**2. In the terminal type run.py and press enter**
+**2. In the terminal type _python run.py_ and press enter**
+
+```python
+python run.py
+```
+
 ![8_RunWave](uploads/1a87781449b3247b6560be2f0c2e44fe/8_RunWave.png)
 
 **3. From this point, after 1-2 minutes, wave should open.**
 
 **4. See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave.**
 ![9_WaveHomeScreen](uploads/84d6dd765ef6897ff46cd91687ea46d9/9_WaveHomeScreen.png)
+
 
