@@ -44,7 +44,8 @@ This is the chosen software within the MRC Epidemiology unit used for command li
 **3.1. Open pycharm**
 
 **3.2 Create new project and give it the folder path to the top level folder where Wave as extracted to.** 
-![1_PycharmProject](uploads/fcd366d074b8a1204606b2d46e9ce1b6/1_PycharmProject.png)
+
+![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.1_PycharmProject.png)
 
 **3.3 Create a new environment**
 - Following the screenshot below all settings should be correct
@@ -53,16 +54,18 @@ This is the chosen software within the MRC Epidemiology unit used for command li
 - Leave python version as default 
 - Untick create a main.py
 
-![2_PycharmProjectSettings](uploads/f374131c8bcfcebceb79694a97019940/2_PycharmProjectSettings.png)
+![Pycharm settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.3_PycharmProjectSettings.png)
 
 **3.4 Once done click Create > Create from existing sources > This window**
 - This will take a few minutes for all to be set up to complete
-![3_PycharmExistingSource](uploads/8afec82054e37513563189400beb6cdb/3_PycharmExistingSource.png)
 
-**3.5 The pycharm project should now be made and complete**
+![Pycharm existing settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.4_PycharmExistingSource.png)
+
+**3.5 The Pycharm project should now be made and complete**
 
 **3.6 Click Terminal (button left hand corner). This will open the project folder which has just been specified.**
-![4_Pycharm_NewTerminal](uploads/80d2aa524d46d860e5a3178895af9c9b/4_Pycharm_NewTerminal.png)
+
+![Pycharm New Terminal](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.6_Pycharm_NewTerminal.png)
 
 **3.7 Change to the area the requirement file has been saved (cd “folder”).**
 - If the Wave folder has been saved in the main project folder it could be typed as "cd _wave folder_".
@@ -72,7 +75,7 @@ cd wave_folder
 ```
 - Once typed in press enter
 
-![5_Cd_WaveFolder](uploads/9a249d582cca4769e9891b7723f42367/5_Cd_WaveFolder.png)
+![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.7_Cd_WaveFolder.png)
 
 **3.8 Type pip install –r requirements.txt**
 
@@ -83,7 +86,7 @@ pip install -r requirements.txt
 - This could take up to 20-30 minutes depending on your own PC
 - The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
 
-![6_RequirementsTxt](uploads/1bda10f7f079862deafb2e980cf4dbc6/6_RequirementsTxt.png)
+![Requirements.txt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.8_RequirementsTxt.png)
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
 Move on to (link) for opening Wave.
@@ -93,12 +96,12 @@ Move on to (link) for opening Wave.
 
 **4.1 Navigate to the study folder that has the Wave program folder in**
 
-![4.1_WndwCmdLine](uploads/1f5fc269d1238aaf1429eed8c684ad2e/4.1_WndwCmdLine.png)
+![4.1_WndwCmdLine](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.1_WndwCmdLine.png)
 
 **4.2 Type cmd into the address bar and press enter**
 - This will open a cmd line at the study level folder (to save a lot of navigation)
 
-![4.2_WndwCmdLine_cmd](uploads/cb43aeea38f1c6bf35d656a0a314c564/4.2_WndwCmdLine_cmd.png)
+![4.2_WndwCmdLine_cmd](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.2_WndwCmdLine_cmd.png)
 
 **4.3 Create a python virtual environment**
 - In the command window type in **python -m venv env** and press enter
@@ -120,11 +123,11 @@ cd env
 Scripts\activate
 ```
 
-![4.3_VirtEnvironment](uploads/dcca61243c18ac65b21160f1e758dbe7/4.3_VirtEnvironment.PNG)
+![4.3_VirtEnvironment](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.3_VirtEnvironment.png)
 
 - Once activated **(env)** will appear before the folder path in the window
 
-![4.4_EnvWord](uploads/0a3a393441d9e9aaac2cd745befedcb3/4.4_EnvWord.PNG)
+![4.4_EnvWord](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.4_EnvWord.png)
 
 **4.5 Change directory to the downloaded Wave folder in the main study directory**
 - With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"_name of wave folder_" and press enter
@@ -143,18 +146,22 @@ pip install –r requiquirements.txt
 
 -This should take between 20-30 minutes to install the all the packages needed
 
-![4.6_requirementstxt](uploads/f5d9b5a3a6e5742aeaa5fc25d1c0bc52/4.6_requirementstxt.png)
+![4.6_requirementstxt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.6_requirementstxt.png)
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
 Move on to (link) for opening Wave.
 
 4.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **Scripts\deactivate** and press enter. 
-- env will then dissapear from the beginning of the folder path
+- env will then disappear from the beginning of the folder path
 
 ```
 cd ..\env
 Scripts\deactivate
 ```
+
+![deactivate virtual env](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.7_deactivate_env.png)
+
+
 
 ***
  
@@ -170,11 +177,11 @@ The instructions below should work if using either Pycharm or Windows Command Li
 python run.py
 ```
 
-![8_RunWave](uploads/1a87781449b3247b6560be2f0c2e44fe/8_RunWave.png)
+![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_2.png)
 
 **3. From this point, after 1-2 minutes, wave should open.**
 
 **4. See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave.**
-![9_WaveHomeScreen](uploads/84d6dd765ef6897ff46cd91687ea46d9/9_WaveHomeScreen.png)
+![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
 
 
