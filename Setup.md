@@ -1,12 +1,16 @@
 # Wave download and setup
 
-[[_TOC_]]
+- [Wave download and setup](#wave-download-and-setup)
+  * [1. Downloading the .exe file](#1-downloading-the-exe-file)
+  * [2. Downloading Wave from Github (for Python install)](#2-downloading-wave-from-github--for-python-install-)
+  * [3. Pycharm install for Wave](#3-pycharm-install-for-wave)
+  * [4. Windows Command Line install for Wave](#4-windows-command-line-install-for-wave)
+  * [Running Wave from the command line](#running-wave-from-the-command-line)
 
 ## 1. Downloading the .exe file
-
 This section will move through downloading and running the .exe file for wave
 
-## 2 Downloading Wave from Gitlab (for Python install)
+## 2. Downloading Wave from Github (for Python install)
 This set up is to be used if the .exe file will not install correctly. If the .exe file is available and can be run please use that.
 Please note Python will already need to be installed on your machine in order to run through the install steps in these instructions.
 
@@ -19,7 +23,7 @@ Please note Python will already need to be installed on your machine in order to
 - This might automatically download into your Downloads folder if no location is asked for.
 
 **2.3 Place the downloaded zip folder into the study folder & Extract here.**
-- When extracting the zip make sure to move up a level rather than leaving anything too within folders. 
+- When extracting the zip make sure to move up a level rather than leaving anything too hidden within folders. 
 - Ideally this will leave all wave files within one folder in the study folder. 
 
 ** At this point wave is ready to be set up using the command line. There are two sets of instructions below.**
@@ -28,7 +32,7 @@ Please note Python will already need to be installed on your machine in order to
 2. Widows Command line (link)
 - If no access to pycharm, the similar code can be used to within windows command line.
 
-## 3 Pycharm install for Wave
+## 3. Pycharm install for Wave
 This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions (link)
 
 **3.1. Open pycharm**
@@ -49,18 +53,27 @@ This is the chosen software within the MRC Epidemiology unit used for command li
 - This will take a few minutes for all to be set up to complete
 ![3_PycharmExistingSource](uploads/8afec82054e37513563189400beb6cdb/3_PycharmExistingSource.png)
 
-**3.5 The project should now be completed being made**
+**3.5 The pycharm project should now be made and complete**
 
 **3.6 Click Terminal (button left hand corner). This will open the project folder which has just been specified.**
 ![4_Pycharm_NewTerminal](uploads/80d2aa524d46d860e5a3178895af9c9b/4_Pycharm_NewTerminal.png)
 
 **3.7 Change to the area the requirement file has been saved (cd “folder”).**
-- If the Wave folder has been saved in the main project folder it could be typed as "cd <wave folder>".
-- Once typed in in press enter
+- If the Wave folder has been saved in the main project folder it could be typed as "cd _wave folder_".
+
+```python
+cd wave_folder
+```
+- Once typed in press enter
 
 ![5_Cd_WaveFolder](uploads/9a249d582cca4769e9891b7723f42367/5_Cd_WaveFolder.png)
 
 **3.8 Type pip install –r requirements.txt**
+
+```python
+pip install -r requirements.txt
+```
+
 - This could take up to 20-30 minutes depending on your own PC
 - The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
 
@@ -69,7 +82,7 @@ This is the chosen software within the MRC Epidemiology unit used for command li
 **At this point everything that needs installing has been installed and should not need to be run again.**
 Move on to (link) for opening Wave.
 
-## 4 Windows Command Line install for Wave
+## 4. Windows Command Line install for Wave
 
 **4.1 Navigate to the study folder that has the Wave program folder in**
 
@@ -89,9 +102,9 @@ Move on to (link) for opening Wave.
 - Change directory to the newly created environment folder (env)  
 
 `cd env`
-- Once in type Script\activate to activate the virtual environment
+- Once in type Scripts\activate to activate the virtual environment
 
-`Script\activate`
+`Scripts\activate`
 
 ![4.3_VirtEnvironment](uploads/dcca61243c18ac65b21160f1e758dbe7/4.3_VirtEnvironment.PNG)
 
@@ -100,15 +113,19 @@ Move on to (link) for opening Wave.
 ![4.4_EnvWord](uploads/0a3a393441d9e9aaac2cd745befedcb3/4.4_EnvWord.PNG)
 
 **4.5 Change directory to the downloaded Wave folder in the main study directory**
-- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"name of wave folder" and press enter
+- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"_name of wave folder_" and press enter
 
-`cd ..\WaveExtract`
+```
+cd ..\WaveExtract
+```
 
 **4.6 Install all the python packages to the virtual environment**
 - All packages needed are detailed in the requirements 
 - Type pip install –r requirements.txt
 
-`pip install –r requiquirements.txt`
+```python
+pip install –r requiquirements.txt
+```
 
 -This should take between 20-30 minutes to install the all the packages needed
 
@@ -117,7 +134,13 @@ Move on to (link) for opening Wave.
 **At this point everything that needs installing has been installed and should not need to be run again.**
 Move on to (link) for opening Wave.
 
-4.7 once finished in the virtual environment navigate back to the 
+4.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **Scripts\deactivate** and press enter. 
+- env will then dissapear from the beginning of the folder path
+
+```
+cd ..\env
+Scripts\deactivate
+```
 
  
 ## Running Wave from the command line
