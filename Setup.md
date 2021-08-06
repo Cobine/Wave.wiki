@@ -39,7 +39,7 @@ Please note Python will already need to be installed on your machine in order to
 ***
 
 ## 3. Pycharm install for Wave
-This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions (link)
+This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions. Click [Here](https://github.com/Cobine/Wave/wiki/Setup#4-windows-command-line-install-for-wave) to go to section 4.
 
 **3.1. Open pycharm**
 
@@ -182,6 +182,7 @@ python run.py
 **3. From this point, after 1-2 minutes, wave should open.**
 
 **4. See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave.**
+
 ![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
 
 
