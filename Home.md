@@ -19,12 +19,6 @@ To load a file either enter the full path, including filename, into the data fil
 
 ## Resources
 
-## Help & Community 
- 
-
-Output (from MRC-Epid github page)
-
-
 ### Setup
 - With there being an .exe file for Wave, no additional set up is needed if that method is being used. 
 - If the .exe file cannot be run on your system, please attempt to run the program following the information below. 
@@ -33,10 +27,20 @@ Output (from MRC-Epid github page)
 
 [Click here to navigate to the command line set up page](Setup)
 
-
 ### User Guide
 - Once the program has been installed and is ready to go, the basic information on how to run this can be found here:
 
 [Click here to access the Basics User Guide](Basics)
+
+## Help & Community 
+ 
+### FAQ
+
+
+
+
+
+
+
 
 
