@@ -73,3 +73,4 @@ This set up is to be used if the .exe file will not install correctly. If the .e
 
 **4. See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave.**
 ![9_WaveHomeScreen](uploads/84d6dd765ef6897ff46cd91687ea46d9/9_WaveHomeScreen.png)
+
