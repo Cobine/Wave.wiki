@@ -131,7 +131,7 @@ Scripts\activate
 ![4.4_EnvWord](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.4_EnvWord.png)
 
 **4.5 Change directory to the downloaded Wave folder in the main study directory**
-- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"_name of wave folder_" and press enter
+- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"_name of wave folder_"** and press enter
 
 ```
 cd ..\WaveExtract
@@ -205,7 +205,7 @@ _**ENVIRONMENT SCREENSHOT**_
 _**ENVIRONMENT SCREENSHOT**_
 
 **5.5 Change directory to the downloaded Wave folder in the main study directory**
-- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ../"_name of wave folder_" and press enter
+- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ../"_name of wave folder_"** and press enter
 
 ```
 cd ../WaveExtract
