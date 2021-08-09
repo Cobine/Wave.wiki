@@ -150,9 +150,10 @@ pip install –r requirements.txt
 ![4.6_requirementstxt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.6_requirementstxt.png)
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
+
 Move on to (link) for opening Wave.
 
-** 4.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **Scripts\deactivate** and press enter. **
+**4.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **Scripts\deactivate** and press enter.**
 - env will then disappear from the beginning of the folder path
 
 ```
@@ -223,9 +224,10 @@ pip install –r requirements.txt
 _**REQUIREMENTS SCREENSHOT**_
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
+
 Move on to (link) for opening Wave.
 
-**5.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **bin/deactivate** and press enter. ** 
+**5.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **bin/deactivate** and press enter.** 
 - env will then disappear from the beginning of the folder path
 
 ```
