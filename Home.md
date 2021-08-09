@@ -1,5 +1,10 @@
 ----
-[[_TOC_]]
+- [Introduction](#introduction)
+- [Resources](#resources)
+  * [Setup](#setup)
+  * [User Guide](#user-guide)
+- [Help & Community](#help---community)
+  * [FAQ](#faq)
 
 ## Introduction 
 
@@ -22,8 +27,6 @@ To load a file either enter the full path, including filename, into the data fil
 ### Setup
 - With there being an .exe file for Wave, no additional set up is needed if that method is being used. 
 - If the .exe file cannot be run on your system, please attempt to run the program following the information below. 
-
-**Note: Set up is only required for command line Wave running.**
 
 [Click here to navigate to the command line set up page](Setup)
 
