@@ -141,7 +141,7 @@ cd ..\WaveExtract
 - Type pip install –r requirements.txt
 
 ```python
-pip install –r requiquirements.txt
+pip install –r requirements.txt
 ```
 
 -This should take between 20-30 minutes to install the all the packages needed
