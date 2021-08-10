@@ -36,6 +36,8 @@ To load a file either enter the full path, including filename, into the data fil
 [Click here to access the Basics User Guide](Basics)
 
 ## Help & Community 
+
+[Gitter](https://gitter.im/MRC-Wave/Support)
  
 ### FAQ
 
