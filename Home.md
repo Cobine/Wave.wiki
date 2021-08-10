@@ -24,24 +24,19 @@ To load a file either enter the full path, including filename, into the data fil
 
 ## Resources
 
-### Setup
-- With there being an .exe file for Wave, no additional set up is needed if that method is being used. 
-- If the .exe file cannot be run on your system, please attempt to run the program following the information below. 
+- [Introduction](Introduction)
+- [Releases](https://github.com/Cobine/Wave/releases)
+- [Tutorials](Basics)
+- [Examples](Examples)
 
-[Click here to navigate to the command line set up page](Setup)
+### Help & Community 
 
-### User Guide
-- Once the program has been installed and is ready to go, the basic information on how to run this can be found here:
-
-[Click here to access the Basics User Guide](Basics)
-
-## Help & Community 
-
-[Gitter](https://gitter.im/MRC-Wave/Support)
+- [Gitter](https://gitter.im/MRC-Wave/Support)
+- [FAQ](FAQ)
  
-### FAQ
+## Getting Started
 
-
+The quickest way of getting started with Wave is by downloading the latest [executable](https://github.com/Cobine/Wave/releases) along with the example [files](https://github.com/Cobine/Wave). Please read the [Tutorials](Basics) page for general advice or for more specific queries, as well as technical support, please visit the Wave community [Gitter](https://gitter.im/MRC-Wave/Support) page.
 
 
 
