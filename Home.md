@@ -4,7 +4,7 @@
   * [Setup](#setup)
   * [User Guide](#user-guide)
 - [Help & Community](#help---community)
-  * [Gitter](#Gitter)
+  * [Gitter](#gitter)
   * [FAQ](#faq)
 
 ## Introduction 
