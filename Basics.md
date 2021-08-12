@@ -2,9 +2,9 @@
 
 - [User guide for Wave](#user-guide-for-wave)
     * [1. Opening the Software](#opening-the-software)
-    * [2. Home Screen](#home-screen)
-    * [3. Loading Files](#loading-files)
-    * [4. Load Output folder](#load-output-folder)
+    * [2.Home Screen](#home-screen)
+    * [3.Loading Files](#loading-files)
+    * [4.Load Output folder](#load-output-folder)
     * [5. Selecting files](#selecting-files)
     * [6. Processing files](#processing-files)
     * [7. Configuration](#configuration)
@@ -43,7 +43,7 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.4_Loadfiles.png)   
   
   
-## 4. Load Output folder    
+### 4. Load Output folder    
 - Select the Output Folder browse button.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)
 - Navigate to the desired folder and click 'Select folder'
