@@ -90,12 +90,12 @@ Files to be processed can be selected by two methods;
   
 
 ##  7. Configuration   
-##### 7.1 Monitor  
+## 7.1 Monitor  
 - The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
-##### 7.2 Resolution (in minutes)  
+### 7.2 Resolution (in minutes)  
 - More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).  
 - Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.  
-##### 7.3 Statistics  
+### 7.3 Statistics  
 - Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
 - Use the scroll bar to view all statistics and checkboxes.
   
@@ -107,19 +107,19 @@ Files to be processed can be selected by two methods;
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
   
-##### 8.1 Statistics  
+### 8.1 Statistics  
 Processing Epoch (seconds): The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
   
 Noise Cutoff (milli-g): The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
-##### 8.2 Plotting   
+### 8.2 Plotting   
   
 Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
    
 Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
 Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
-##### 8.3 Thresholds  
+### 8.3 Thresholds  
 The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.  
    
   
