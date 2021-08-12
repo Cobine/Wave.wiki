@@ -44,18 +44,15 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
   
   
 ### 4. Load Output folder    
-- Select the Output Folder browse button.   
+4.1 Select the Output Folder browse button.   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
-- Navigate to the desired folder and click 'Select folder'   
+4.2 Navigate to the desired folder and click 'Select folder'   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)    
-- This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
-
+4.3 This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
-- A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
-
+4.4 A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
-- The output folder will then appear at the bottom of the software, beneath the processing box
-
+4.5 The output folder will then appear at the bottom of the software, beneath the processing box
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
   
 ### 5. Selecting files    
