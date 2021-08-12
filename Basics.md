@@ -68,7 +68,7 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
 
 ## 6. Processing files    
-**6.1** When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.  
+**6.1 When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.**     
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
   
