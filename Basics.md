@@ -8,7 +8,7 @@
     + [Selecting files](#selecting-files)
     + [Processing files](#processing-files)
     + [Configuration](#configuration)
-    + [Settings](#settings)
+    + [Additional Settings](#additional-settings)
     + [Data Dictionary](#data-dictionary)
 
 ---
