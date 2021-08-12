@@ -23,7 +23,7 @@ The home screen can be broken down into 3 sections:
 2. **Configuration:** section to toggle between file types and edit the settings for the results  
 3. **Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
-![](V:\Functional_Groups\PhysicalActivity\PA_Tech_Team\Wave\_documents\Basic_User_Screenshots2\1.0_WaveHomeScreen.png)
+
   
 ### Loading Files   
 Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
