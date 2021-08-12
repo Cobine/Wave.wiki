@@ -14,11 +14,11 @@
 
 ---
 
-### 1. Opening the Software  
+## 1. Opening the Software  
 To run, open the exe.
   
   
-### 2. Home Screen
+## 2. Home Screen
 The home screen can be broken down into 3 sections:  
 1. **Files:** section for loading files and setting the output folder  
 2. **Configuration:** section to toggle between file types and edit the settings for the results  
@@ -26,7 +26,7 @@ The home screen can be broken down into 3 sections:
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)
   
-### 3. Loading Files   
+## 3. Loading Files   
 Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
   
 **3.1 Browse (single and multiple file selection) -**     
@@ -43,7 +43,7 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.4_Loadfiles.png)   
   
   
-### 4. Load Output folder    
+## 4. Load Output folder    
 **4.1** Select the Output Folder browse button.   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
 **4.2** Navigate to the desired folder and click 'Select folder'   
@@ -55,7 +55,7 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 **4.5** The output folder will then appear at the bottom of the software, beneath the processing box   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
   
-### 5. Selecting files    
+## 5. Selecting files    
 Files to be processed can be selected by two methods;  
   
 **5.1 individually checking the box next to the file name and path**     
@@ -67,7 +67,7 @@ Files to be processed can be selected by two methods;
 **5.3 Use the 'Clear selection' button to remove all the selected files**     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
 
-### 6. Processing files    
+## 6. Processing files    
   - When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.  
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
@@ -89,7 +89,7 @@ Files to be processed can be selected by two methods;
 {ADD SCREENSHOT WHEN HAVE THIS}
   
 
-###  7. Configuration   
+##  7. Configuration   
 ##### 7.1 Monitor  
 - The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
 ##### 7.2 Resolution (in minutes)  
@@ -102,7 +102,7 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
   
   
-### 8. Additional Settings    
+## 8. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
@@ -130,7 +130,7 @@ The threshold categories can be edited by clicking and typing in the 'Start Poin
 - To change the settings back to the default, click 'Default', 'Submit' and then 'OK' in the pop up window.  
     
   
-### 9. Data Dictionary  
+## 9. Data Dictionary  
   
 A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data dictionary’.  The following window will appear:  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)   
