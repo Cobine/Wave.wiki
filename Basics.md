@@ -23,39 +23,39 @@ The home screen can be broken down into 3 sections:
 2. **Configuration:** section to toggle between file types and edit the settings for the results  
 3. **Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
-
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)
   
 ### Loading Files   
 Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
   
 **1. Browse** (single and multiple file selection) -  
-![image](uploads/f900d9126c0bda3a5f3e7b340388e6ab/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.0_Loadfiles.png)   
 - Use the 'Browse' button to open a dialog box and select either one or multiple files so they appear in the 'File name:' box.  
-![image](uploads/dbb8dc51819a70f549ec58b13075384a/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.1_Loadfiles.png)   
 - Click 'Open' to confirm the file selection. This will populate the file list under the Processing > Data tab.  
-![image](uploads/f7efba18a4be2519fcf25da4ef3a90b8/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
 **2. Entering path and filename** (single file selection) - 
 - Enter the full path, including filename, into the Data Files: dialog box and click submit.  
-![image](uploads/d4e9825c6a75c79be6e6729c5b568f21/image.png)    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.3_Loadfiles.png)   
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
-![image](uploads/92c07dd461f26bd23da7c41b9e79ecfe/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.4_Loadfiles.png)   
   
   
 ### Load Output folder    
 - Select the Output Folder browse button.  
-![image](uploads/e83ec00bd8225963110f1d14dd3bfd90/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)
 - Navigate to the desired folder and click 'Select folder'
-![image](uploads/5787126ed8abcba6fdc9a2b15ce074f2/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png) 
 -This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"
 
-![Output_Folder_Head](uploads/a3c3ece6340dea94faacd237159be5af/Output_Folder_Head.png)
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)
 - A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
 
-![Output_Folder_Confirm](uploads/a4af2155ffab4f1848907cd5cf1a48ec/Output_Folder_Confirm.png)
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)   
 - The output folder will then appear at the bottom of the software, beneath the processing box
 
-![Output_Folder_bottom](uploads/f438203e6a7e9209d25fa0b07254d3d5/Output_Folder_bottom.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
   
 ### Selecting files    
 Files to be processed can be selected by two methods;  
