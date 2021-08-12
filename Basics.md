@@ -61,28 +61,28 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 Files to be processed can be selected by two methods;  
   
 1) individually checking the box next to the file name and path  
-![image](uploads/17f8b4854e0ec3f9d99c394240aa6e12/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
   
 2) clicking the 'Select all' button to select all of the files that have been loaded  
-![image](uploads/ecf6698e6fe5835a8582a55a2a0209be/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
   
 Use the 'Clear selection' button to remove all the selected files.  
-![image](uploads/e77d4c3652996c74d9ca986e847d614b/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
 
 ### Processing files    
   - When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.  
   
-![image](uploads/8448648b3aee1fbef31b63c1b9d03813/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
   
 - Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.  
 **Pending:** the file is queued for processing  
 **Running:** the file is currently being processed  
 **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
 
-![image](uploads/6a78368fb3d183ff071a37dba463741a/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
   
 - The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.
-![image](uploads/dde92c41352d795cbc721cd64d2b19ae/image.png) ![image](uploads/c4f8e4ac12527d650aaad0b5b434debf/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)
   
 
 ### Cancelling a process  
@@ -101,13 +101,13 @@ Use the 'Clear selection' button to remove all the selected files.
 - Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
 - Use the scroll bar to view all statistics and checkboxes.
   
-![image](uploads/f0fedcced09ed4adce0995137f22c48c/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
   
   
 ### Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
-![image](uploads/486743b5455cb0086cf8b29332f80af6/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
   
 ##### Statistics  
 Processing Epoch (seconds): The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
@@ -135,9 +135,9 @@ The threshold categories can be edited by clicking and typing in the 'Start Poin
 ### Data Dictionary  
   
 A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data dictionary’.  The following window will appear:  
-![image](uploads/571514ce4b36f42954393c99fc77007e/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)   
 In this Data Dictionary pop up window, the variables can be sorted by {ADD SORTING LIST HERE}.  
 Use the ‘Filter pattern’ box to search through variable names, variable examples or variable descriptions.  
-![image](uploads/38fde6ae51ae3bf164abf8c550c10922/image.png)  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)
 Use the ‘Filter column’ drop down box to change between these options for searching.  
-![image](uploads/77d73f8e89f0a982a26b939acd55e20f/image.png)
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)   
