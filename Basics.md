@@ -29,14 +29,14 @@ The home screen can be broken down into 3 sections:
 ### 3. Loading Files   
 Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
   
-**3.1 Browse** (single and multiple file selection) -  
+**3.1 Browse (single and multiple file selection) -**     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.0_Loadfiles.png)   
 - Use the 'Browse' button to open a dialog box and select either one or multiple files so they appear in the 'File name:' box.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.1_Loadfiles.png)   
 - Click 'Open' to confirm the file selection. This will populate the file list under the Processing > Data tab.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
-**3.2 Entering path and filename** (single file selection) - 
+**3.2 Entering path and filename (single file selection) -**   
 - Enter the full path, including filename, into the Data Files: dialog box and click submit.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.3_Loadfiles.png)   
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
@@ -44,27 +44,27 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
   
   
 ### 4. Load Output folder    
-4.1 Select the Output Folder browse button.   
+**4.1** Select the Output Folder browse button.   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
-4.2 Navigate to the desired folder and click 'Select folder'   
+**4.2** Navigate to the desired folder and click 'Select folder'   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)    
-4.3 This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
+**4.3** This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
-4.4 A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
+**4.4** A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
-4.5 The output folder will then appear at the bottom of the software, beneath the processing box
+**4.5** The output folder will then appear at the bottom of the software, beneath the processing box
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
   
 ### 5. Selecting files    
 Files to be processed can be selected by two methods;  
   
-5.1 individually checking the box next to the file name and path  
+**5.1 individually checking the box next to the file name and path**     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
   
-5.2 clicking the 'Select all' button to select all of the files that have been loaded  
+**5.2 clicking the 'Select all' button to select all of the files that have been loaded**    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
   
-5.3 Use the 'Clear selection' button to remove all the selected files.  
+**5.3 Use the 'Clear selection' button to remove all the selected files**     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
 
 ### 6. Processing files    
@@ -90,12 +90,12 @@ Files to be processed can be selected by two methods;
   
 
 ###  7. Configuration   
-##### Monitor  
+##### 7.1 Monitor  
 - The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
-##### Resolution (in minutes)  
+##### 7.2 Resolution (in minutes)  
 - More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).  
 - Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.  
-##### Statistics  
+##### 7.3 Statistics  
 - Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
 - Use the scroll bar to view all statistics and checkboxes.
   
@@ -107,19 +107,19 @@ Files to be processed can be selected by two methods;
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
   
-##### Statistics  
+##### 8.1 Statistics  
 Processing Epoch (seconds): The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
   
 Noise Cutoff (milli-g): The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
-##### Plotting   
+##### 8.2 Plotting   
   
 Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
    
 Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
 Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
-##### Thresholds  
+##### 8.3 Thresholds  
 The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.  
    
   
