@@ -43,7 +43,7 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.4_Loadfiles.png)   
   
   
-### 4. Load Output folder    
+## 4. Load Output folder    
 - Select the Output Folder browse button.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)
 - Navigate to the desired folder and click 'Select folder'
