@@ -20,9 +20,9 @@ To run, open the exe.
   
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
-1. **Files:** section for loading files and setting the output folder  
-2. **Configuration:** section to toggle between file types and edit the settings for the results  
-3. **Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
+**1. Files:** section for loading files and setting the output folder  
+**2. Configuration:** section to toggle between file types and edit the settings for the results  
+**3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)
   
@@ -44,15 +44,15 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
   
   
 ## 4. Load Output folder    
-**4.1** Select the Output Folder browse button.   
+**4.1 Select the Output Folder browse button.**      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
-**4.2** Navigate to the desired folder and click 'Select folder'   
+**4.2 Navigate to the desired folder and click 'Select folder'**      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)    
-**4.3** This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"     
+**4.3 This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit".**       
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
-**4.4** A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.   
+**4.4 A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.**      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
-**4.5** The output folder will then appear at the bottom of the software, beneath the processing box   
+**4.5 The output folder will then appear at the bottom of the software, beneath the processing box**      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
   
 ## 5. Selecting files    
@@ -72,25 +72,25 @@ Files to be processed can be selected by two methods;
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
   
-**6.2** Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.  
+**6.2 Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.**     
 **Pending:** the file is queued for processing  
 **Running:** the file is currently being processed  
 **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
   
-**6.3** The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)
-  
+**6.3 The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.**      
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)   
+    
    
-**6.4** Cancelling a process  
+**6.4 Cancelling a process**     
 - If the status of a file is 'Pending', it is possible to cancel the processing for this file. To do so, select the file and click 'CANCEL' at the bottom of the Status page.  
   
 {ADD SCREENSHOT WHEN HAVE THIS}
   
 
 ##  7. Configuration   
-## 7.1 Monitor  
+### 7.1 Monitor  
 - The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
 ### 7.2 Resolution (in minutes)  
 - More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).  
