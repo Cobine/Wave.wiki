@@ -47,7 +47,8 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 - Select the Output Folder browse button.   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
 - Navigate to the desired folder and click 'Select folder'   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)    
+   
 -This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
