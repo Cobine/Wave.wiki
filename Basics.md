@@ -44,16 +44,16 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
   
   
 ### 4. Load Output folder    
-- Select the Output Folder browse button.  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)
-- Navigate to the desired folder and click 'Select folder'
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png) 
--This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"
+- Select the Output Folder browse button.   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
+- Navigate to the desired folder and click 'Select folder'   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)   
+-This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit"   
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
 - A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
 - The output folder will then appear at the bottom of the software, beneath the processing box
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
@@ -61,13 +61,13 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ### 5. Selecting files    
 Files to be processed can be selected by two methods;  
   
-1) individually checking the box next to the file name and path  
+5.1 individually checking the box next to the file name and path  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
   
-2) clicking the 'Select all' button to select all of the files that have been loaded  
+5.2 clicking the 'Select all' button to select all of the files that have been loaded  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
   
-Use the 'Clear selection' button to remove all the selected files.  
+5.3 Use the 'Clear selection' button to remove all the selected files.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
 
 ### 6. Processing files    
