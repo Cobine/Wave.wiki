@@ -132,10 +132,10 @@ The threshold categories can be edited by clicking and typing in the 'Start Poin
   
 ## 9. Data Dictionary  
   
-A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data dictionary’.  The following window will appear:  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)   
-In this Data Dictionary pop up window, the variables can be sorted by {ADD SORTING LIST HERE}.  
-Use the ‘Filter pattern’ box to search through variable names, variable examples or variable descriptions.  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)
-Use the ‘Filter column’ drop down box to change between these options for searching.  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)   
+- A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data dictionary’.  The following window will appear:   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)    
+- In this Data Dictionary pop up window, the variables can be sorted by {ADD SORTING LIST HERE}.   
+- Use the ‘Filter pattern’ box to search through variable names, variable examples or variable descriptions.    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)   
+- Use the ‘Filter column’ drop down box to change between these options for searching.     
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)    
