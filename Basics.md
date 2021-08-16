@@ -122,7 +122,7 @@ Plotting epochs can also be removed by double clicking on the specific epoch unt
 ### 8.3 Thresholds  
 The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.  
    
-### 8.4 Save changes and default to original settings   
+**8.4 Save changes and default to original settings**     
 **Save changes**  
 - Save any changes made by clicking 'Submit' and then 'OK' in the pop up window.  
   
