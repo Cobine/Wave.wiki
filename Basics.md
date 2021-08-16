@@ -120,14 +120,13 @@ Additional epochs at which the plots are outputted can be added by double clicki
 Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
 ### 8.3 Thresholds  
-The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.  
-   
+The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.    
+    
 **8.4 Save changes and default to original settings**     
-**Save changes**  
-- Save any changes made by clicking 'Submit' and then 'OK' in the pop up window.  
-  
-**Default settings**  
-- To change the settings back to the default, click 'Default', 'Submit' and then 'OK' in the pop up window.  
+
+- **Save changes:** Save any changes made by clicking 'Submit' and then 'OK' in the pop up window.     
+     
+- **Default settings:** To change the settings back to the default, click 'Default', 'Submit' and then 'OK' in the pop up window.    
     
   
 ## 9. Data Dictionary  
