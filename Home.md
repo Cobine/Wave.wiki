@@ -25,7 +25,7 @@ Wave is a Python library for the processing of waveform accelerometery data. Wav
  
 ## Getting Started
 
-The quickest way of getting started with Wave is by downloading the latest [release](https://github.com/Cobine/Wave/releases) along with the example [files](https://github.com/Cobine/Wave). Please read the [Tutorials](Basics) page for general advice or for more specific queries, as well as technical support, please visit the Wave community [Gitter](https://gitter.im/MRC-Wave/Support) page.
+The quickest way of getting started with Wave is by downloading the latest [release](https://github.com/Cobine/Wave/releases) along with the example [files](https://github.com/Cobine/Wave/tree/main/Example_Files). Please read the [Tutorials](Basics) page for general advice or for more specific queries, as well as technical support, please visit the Wave community [Gitter](https://gitter.im/MRC-Wave/Support) page.
 
 
 
