@@ -11,8 +11,11 @@ Example files can be downloaded from this [repository](https://github.com/Cobine
   * [6. Test File 6 (BIN)](#test3)
 
 ### 1. Test File 1 (CWA)     
-- Test file 1 [test.cwa](https://github.com/Cobine/Wave/blob/main/Example_Files/test.cwa) should be downloaded after installing Wave to check the processing pipeline on your machine.  
+- Test file 1 [test.cwa](https://github.com/Cobine/Wave/blob/main/Example_Files/test.cwa) should be downloaded and used for processing after installing Wave to check the software is working on your machine.
+- Instructions on how to process the test file can be found [here](https://github.com/Cobine/Wave/wiki/Basics#user-guide-for-wave).
   
+AS COMMENT - WE MENTIONED A QUICK REFERENCE GUIDE/ VIDEO SO CAN LINK TO THIS INSTEAD WHEN HAVE THIS   
+    
 ### 2. Test File 2 (CWA)  
   
 ### 3. Test File 3 (CWA)   
