@@ -17,6 +17,7 @@ Wave is a Python library for the processing of waveform accelerometery data. Wav
 - [Releases](https://github.com/Cobine/Wave/releases)
 - [Tutorials](Basics)
 - [Examples](Examples)
+- [Videos](Video)
 
 ### Help & Community 
 
