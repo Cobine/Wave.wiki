@@ -1,3 +1,3 @@
 Test upload.
 
-<video src="sample.mov" width="320" height="200" controls preload></video>
+<video src="C:\Users\Cobin\Downloads\sample.mov" width="320" height="200" controls preload></video>
