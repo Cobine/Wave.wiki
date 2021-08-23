@@ -1,3 +1,3 @@
 Test upload.
 
-<video src="C:\Users\Cobin\Downloads\sample.mov" width="320" height="200" controls preload></video>
+[![Little red riding hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!"
