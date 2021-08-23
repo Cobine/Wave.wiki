@@ -1,7 +1,3 @@
 Test upload.
 
-    <iframe width="560" height="315"
-src="https://www.youtube.com/embed/MUQfKFzIOeU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+[![Elephant poaching in Kenya](https://img.youtube.com/vi/CO5Fl5tTDVY/0.jpg)](https://www.youtube.com/watch?v=CO5Fl5tTDVY)
