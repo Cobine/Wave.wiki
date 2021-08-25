@@ -5,10 +5,10 @@
     * [2. Home Screen](#home-screen)
     * [3. Loading Files](#loading-files)
     * [4. Load Output folder](#load-output-folder)
-    * [5. Selecting files](#selecting-files)
-    * [6. Processing files](#processing-files)
-    * [7. Configuration](#configuration)
-    * [8. Additional Settings](#additional-settings)
+    * [5. Configuration](#configuration)
+    * [6. Additional Settings](#additional-settings)
+    * [7. Selecting files](#selecting-files)
+    * [8. Processing files](#processing-files)
     * [9. Data Dictionary](#data-dictionary)
 
 
@@ -18,8 +18,8 @@
 To run, open the exe.   
 {LINK TO PAGE FOR OPENING SOFTWARE IN PYCHARM}   
   
-Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples#test1) page to download the test files.
-
+Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   
+   
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
 **1. Files:** section for loading files and setting the output folder  
@@ -56,81 +56,82 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
 **4.5 The output folder will then appear at the bottom of the software, beneath the processing box**      
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
-  
-## 5. Selecting files    
-Files to be processed can be selected by two methods;  
-  
-**5.1 individually checking the box next to the file name and path**     
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
-  
-**5.2 clicking the 'Select all' button to select all of the files that have been loaded**    
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
-  
-**5.3 Use the 'Clear selection' button to remove all the selected files**     
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
-
-## 6. Processing files    
-**6.1 When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.**     
-  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
-  
-**6.2 Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.**     
-**Pending:** the file is queued for processing  
-**Running:** the file is currently being processed  
-**Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
-
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
-  
-**6.3 The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.**      
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)   
-    
    
-**6.4 Cancelling a process**     
-- If the status of a file is 'Pending', it is possible to cancel the processing for this file. To do so, select the file and click 'CANCEL' at the bottom of the Status page.  
-  
-{ADD SCREENSHOT WHEN HAVE THIS}
-  
-
-##  7. Configuration   
-### 7.1 Monitor  
+   
+##  5. Configuration   
+### 5.1 Monitor  
 - The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
-### 7.2 Resolution (in minutes)  
+### 5.2 Resolution (in minutes)  
 - More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).  
 - Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.  
-### 7.3 Statistics  
+### 5.3 Statistics  
 - Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
 - Use the scroll bar to view all statistics and checkboxes.
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
   
   
-## 8. Additional Settings    
+## 6. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
   
-### 8.1 Statistics  
+### 6.1 Statistics  
 Processing Epoch (seconds): The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
   
 Noise Cutoff (milli-g): The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
-### 8.2 Plotting   
+### 6.2 Plotting   
   
 Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
    
 Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
 Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
-### 8.3 Thresholds  
+### 6.3 Thresholds  
 The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.    
     
-**8.4 Save changes and default to original settings**     
+**6.4 Save changes and default to original settings**     
 
 - **Save changes:** Save any changes made by clicking 'Submit' and then 'OK' in the pop up window.     
      
 - **Default settings:** To change the settings back to the default, click 'Default', 'Submit' and then 'OK' in the pop up window.    
-    
+   
+   
+## 7. Selecting files    
+Files to be processed can be selected by two methods;  
   
+**7.1 individually checking the box next to the file name and path**     
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
+  
+**7.2 clicking the 'Select all' button to select all of the files that have been loaded**    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
+  
+**7.3 Use the 'Clear selection' button to remove all the selected files**     
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
+   
+   
+## 8. Processing files    
+**8.1 When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.**     
+  
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
+  
+**8.2 Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.**     
+**Pending:** the file is queued for processing  
+**Running:** the file is currently being processed  
+**Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
+
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
+  
+**8.3 The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.**      
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)   
+    
+   
+**8.4 Cancelling a process**     
+- It is possible to cancel the processing for this file. To do so, select the file and click 'CANCEL' at the bottom of the Status page.  
+  
+{ADD SCREENSHOT WHEN HAVE THIS}    
+     
 ## 9. Data Dictionary  
   
 - A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data Dictionary’.  The following window will appear:   
