@@ -23,8 +23,8 @@ The quickest way of getting started with Wave is by downloading the latest [rele
    
 ## IT Requirements & Performance   
    
-- [Operating System requirements](#IT-Requirements)   
-- [Performance](#IT-Requirements#performance)   
+- [Operating System requirements](https://github.com/Cobine/Wave/wiki/IT-Requirements)   
+- [Performance](https://github.com/Cobine/Wave/wiki/IT-Requirements)   
       
 ## Resources
    
