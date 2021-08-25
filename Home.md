@@ -29,7 +29,7 @@ The quickest way of getting started with Wave is by downloading the latest [rele
 - [Videos](Video)
 
 
-### Help & Community 
+## Help & Community 
 
 - [Gitter](https://gitter.im/MRC-Wave/Support)
 - [FAQ](FAQ)
