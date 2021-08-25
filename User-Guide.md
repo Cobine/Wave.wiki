@@ -15,9 +15,11 @@
 ---
 
 ## 1. Opening the Software  
-To run, open the exe.
+To run, open the exe.   
+{LINK TO PAGE FOR OPENING SOFTWARE IN PYCHARM}   
   
-  
+Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples#test1) page to download the test files.
+
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
 **1. Files:** section for loading files and setting the output folder  
