@@ -1,14 +1,13 @@
 ----
-[Introduction](#introduction)
-[Getting Started](#getting-started)
-[Resources](#resources)
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Resources](#resources)
   * [Setup](#setup)
   * [Releases](https://github.com/Cobine/Wave/releases)
   * [User Guide](#user-guide)
   * [Example Files](Examples)
   * [Videos](Video)
-
-[Help & Community](#help---community)
+- [Help & Community](#help---community)
   * [Gitter](#gitter)
   * [FAQ](#faq)
 
