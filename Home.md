@@ -4,7 +4,7 @@
 - [Getting Started](#getting-started)
 - [IT Requirements & Performance](#it-requirements)
 - [Resources](#resources)
-  * [Setup](#setup)
+  * [Setup](Setup)
   * [Releases](https://github.com/Cobine/Wave/releases)
   * [User Guide](User-Guide)
   * [Example Files](Examples)
