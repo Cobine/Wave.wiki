@@ -38,12 +38,11 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 - Click 'Open' to confirm the file selection. This will populate the file list under the Processing > Data tab.  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
-**3.2 Entering path and filename (single file selection) -**   
+**3.2 Entering path and filename (single file selection) -**  
+If you cannot browse for the data files, you can type this in:   
 - Enter the full path, including filename, into the Data Files: dialog box and click submit.  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.3_Loadfiles.png)   
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.4_Loadfiles.png)   
-  
+   
   
 ## 4. Load Output folder    
 **4.1 Select the Output Folder browse button.**      
@@ -132,6 +131,8 @@ Files to be processed can be selected by two methods;
   
 {ADD SCREENSHOT WHEN HAVE THIS}    
      
+**NOTE** To add more data files, follow section **3. Loading Files** again and return to the 'Data' tab to confirm they have populated in the window.   
+   
 ## 9. Data Dictionary  
   
 - A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data Dictionary’.  The following window will appear:   
