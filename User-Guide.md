@@ -123,15 +123,15 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
   
 **8.3 The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.**      
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.2_Processing_Files.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) 
     
    
 **8.4 Cancelling a process**     
-- It is possible to cancel the processing for this file. To do so, select the file and click 'CANCEL' at the bottom of the Status page.  
-  
+- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page. Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.   
+   
 {ADD SCREENSHOT WHEN HAVE THIS}    
      
-**NOTE** To add more data files, follow section **3. Loading Files** again and return to the 'Data' tab to confirm they have populated in the window.   
+**NOTE:** to add more data files, follow section '3. Loading Files' again and return to the 'Data' tab to confirm they have populated in the window.   
    
 ## 9. Data Dictionary  
   
