@@ -39,7 +39,7 @@ Files can be loaded by two methods; 1) browsing that allows for single and multi
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
 **3.2 Entering path and filename (single file selection) -**  
-If you cannot browse for the data files, you can type this in:   
+If you cannot browse for the data files, you can type the following in:   
 - Enter the full path, including filename, into the Data Files: dialog box and click submit.  
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
    
