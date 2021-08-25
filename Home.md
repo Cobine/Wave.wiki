@@ -6,7 +6,7 @@
 - [Resources](#resources)
   * [Setup](Setup)
   * [Releases](https://github.com/Cobine/Wave/releases)
-  * [User Guide](User-Guide)
+  * [User Guide](https://github.com/Cobine/Wave/wiki/User-Guide/)
   * [Example Files](Examples)
   * [Videos](Video)
 - [Help & Community](#help---community)
