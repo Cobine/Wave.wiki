@@ -1,3 +1,11 @@
+## Required Software
+In order to install wave (wave pycharm) the computer will need both Python and Pycharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
+- [Python](https://www.python.org/downloads)
+- [Pycharm - Community edtion](https://www.jetbrains.com/pycharm/download/#section=windows)
+
+
+## Installing pycharm
+
 ## 3. Pycharm install for Wave
 This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions. Click [Here](https://github.com/Cobine/Wave/wiki/Setup#4-windows-command-line-install-for-wave) to go to section 4.
 
