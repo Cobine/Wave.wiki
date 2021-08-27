@@ -6,7 +6,7 @@ There are several options for using wave
 
 The quickest way to start using Wave is to download the executable file for the Wave Python Library. [Executable](Executable)
 
-### Command Line
+## Command Line
 
 ### PyCharm
 
