@@ -1,4 +1,4 @@
-# Wave download and setup
+# Setup
 
 There are several options for using wave
 
