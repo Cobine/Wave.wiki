@@ -14,6 +14,8 @@ An alternative to [PyCharm](PyCharm)
 
 ### Terminal
 
+[Terminal](Terminal)
+
 
 
 ## Downloading the .exe file
