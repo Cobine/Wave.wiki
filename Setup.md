@@ -14,22 +14,14 @@ An alternative to [PyCharm](PyCharm)
 
 ### Terminal
 
-- [Wave download and setup](#wave-download-and-setup)
-  * [1. Downloading the .exe file](#1-downloading-the-exe-file)
-  * [2. Downloading Wave from Github (for Python install)](#2-downloading-wave-from-github--for-python-install-)
-  * [3. Pycharm install for Wave](#3-pycharm-install-for-wave)
-  * [4. Windows Command Line install for Wave](#4-windows-command-line-install-for-wave)
-  * [5. Mac OS Command Line install for Wave](#5-mac-os-command-line-install-for-wave)
-  * [Running Wave from the command line](#running-wave-from-the-command-line)
 
-***
 
-## 1. Downloading the .exe file
+## Downloading the .exe file
 This section will move through downloading and running the .exe file for wave
 
 ***
 
-## 2. Downloading Wave from Github (for Python install)
+## Downloading Wave from Github (for Python install)
 This set up is to be used if the .exe file will not install correctly. If the .exe file is available and can be run please use that.
 Please note Python will already need to be installed on your machine in order to run through the install steps in these instructions.
 
