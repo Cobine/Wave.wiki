@@ -1,4 +1,4 @@
-# Setup
+# Overview
 
 There are several options for using wave
 
