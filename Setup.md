@@ -14,5 +14,6 @@ An alternative to [PyCharm](PyCharm)
 
 ### Terminal
 
-[Terminal](Terminal)
-
+- [Windows](Windows)
+- [macOS](macOS)
+- [Linux](Linux)
