@@ -1,17 +1,17 @@
+# Pycharm install for Wave
+Pycharm is the chosen software within the MRC Epidemiology unit used for command line work. It is a free software which can be installed on windows/Linux/Mac machines (see section below). For those not used to command line work, Pycharm simplifies the process.
+
 ## Required Software
-In order to install wave (wave pycharm) the computer will need both Python and Pycharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
+In order to install wave (wave Pycharm) the computer will need both Python and Pycharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
 - [Python](https://www.python.org/downloads)
-- [Pycharm - Community edtion](https://www.jetbrains.com/pycharm/download/#section=windows)
+- [Pycharm - Community edition](https://www.jetbrains.com/pycharm/download/#section=windows)
 
 
-## Installing pycharm
+#### Opening Pycharm
+- Click the link found on the desktop 
 
-## 3. Pycharm install for Wave
-This is the chosen software within the MRC Epidemiology unit used for command line work. If you do not have access to this you can follow the Windows command line instructions. Click [Here](https://github.com/Cobine/Wave/wiki/Setup#4-windows-command-line-install-for-wave) to go to section 4.
-
-**3.1. Open pycharm**
-
-**3.2 Create new project and give it the folder path to the top level folder where Wave as extracted to.** 
+#### Create new project 
+- Give it the folder path to the top level folder where Wave as extracted to
 
 ![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.1_PycharmProject.png)
 
