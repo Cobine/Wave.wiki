@@ -10,7 +10,7 @@ The quickest way to start using Wave is to download the executable file for the 
 
 ### PyCharm
 
-An alternative to [PyCharm](PyCharm)
+If you have difficulties running an exe file, an alternative is to use Pycharm to install Wave [PyCharm](PyCharm)
 
 ### Terminal
 
