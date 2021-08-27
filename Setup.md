@@ -1,5 +1,17 @@
 # Wave download and setup
 
+There are several options for using wave
+
+## Executable
+
+The quickest way to start using Wave is to download the executable file for the Wave Python Library. [Executable](Executable)
+
+## Command Line
+
+### PyCharm
+
+### Terminal
+
 - [Wave download and setup](#wave-download-and-setup)
   * [1. Downloading the .exe file](#1-downloading-the-exe-file)
   * [2. Downloading Wave from Github (for Python install)](#2-downloading-wave-from-github--for-python-install-)
