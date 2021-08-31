@@ -1,11 +1,11 @@
-- [Pycharm install for Wave](#pycharm-install-for-wave)
-  * [Required Software](#required-software)
-  * [Downloading Wave](#downloading-wave)
-  * [Setting up virtual environment using Pycharm](#setting-up-virtual-environment-using-pycharm)
-  * [Installing Wave with Pycharm](#installing-wave-with-pycharm)
-
 # Pycharm install for Wave
-Pycharm is the chosen software within the MRC Epidemiology unit used for command line work. It is a free software which can be installed on windows/Linux/Mac machines (see section below). For those not used to command line work, Pycharm simplifies the process.
+Pycharm is the chosen software within the MRC Epidemiology unit used for command line work. It is a free software which can be installed on windows/Linux/Mac machines. For those not used to command line work, Pycharm simplifies the process. The following Steps need to be completed to install and run Wave using PyCharm:
+
+- [Required Software](#required-software)
+- [Downloading Wave](#downloading-wave)
+- [Setting up virtual environment using Pycharm](#setting-up-virtual-environment-using-pycharm)
+- [Installing Wave with Pycharm](#installing-wave-with-pycharm)
+- [Running Wave from Pycharm](#running-wave-from-pycharm)
 
 ## Required Software
 In order to install wave (wave Pycharm) the computer will need both Python and Pycharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
@@ -69,5 +69,17 @@ pip install -r requirements.txt
 
 **At this point everything that needs installing has been installed and should not need to be run again for this project.**
 
-Move on to (link) for opening Wave.
-***
+## Running Wave from Pycharm
+
+- Staying within the same folder, In the terminal type _python run.py_ and press enter
+
+```python
+python run.py
+```
+
+![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_2.png)
+
+- From this point, after 1-2 minutes, wave should open.
+- See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave
+
+![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
