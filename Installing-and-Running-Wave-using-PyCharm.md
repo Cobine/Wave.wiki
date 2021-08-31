@@ -1,3 +1,9 @@
+- [Pycharm install for Wave](#pycharm-install-for-wave)
+  * [Required Software](#required-software)
+  * [Downloading Wave](#downloading-wave)
+  * [Setting up virtual environment using Pycharm](#setting-up-virtual-environment-using-pycharm)
+  * [Installing Wave with Pycharm](#installing-wave-with-pycharm)
+
 # Pycharm install for Wave
 Pycharm is the chosen software within the MRC Epidemiology unit used for command line work. It is a free software which can be installed on windows/Linux/Mac machines (see section below). For those not used to command line work, Pycharm simplifies the process.
 
