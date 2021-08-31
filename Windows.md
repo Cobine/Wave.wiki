@@ -172,22 +172,3 @@ Scripts/deactivate
 
 ---
  
-## Running Wave from the command line
-The instructions below should work if using either Pycharm or Windows Command Line.
-
-**1. As long as everything has been installed, change directory (cd) to the location of the run.py file**
-- If just finished set up, this should be the same folder that you are already in as the run.py file is in the same folder as the requirements.txt
-
-**2. In the terminal type _python run.py_ and press enter**
-
-```python
-python run.py
-```
-
-![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_2.png)
-
-**3. From this point, after 1-2 minutes, wave should open.**
-
-**4. See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave.**
-
-![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
