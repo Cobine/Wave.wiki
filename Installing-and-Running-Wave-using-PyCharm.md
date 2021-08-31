@@ -15,10 +15,10 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 ## Downloading Wave
 - Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
 - Click "Code" and the "Download Zip"
-- This should download Wave to your downloads folder
+    * This should download Wave to your downloads folder
 - move the zip file to the study folder that needs processing
 - unzip the folder leaving it called "Wave-main"
-- Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
+   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
 
 ## Setting up virtual environment using PyCharm
 - Open PyCharm
@@ -28,7 +28,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 
 - Whilst creating the project make sure to follow the settings as shown in the image below (please note, your version of python my be different to that of the image).
 - This will inherit the location of the main folder
-- Make sure to create a new virtual environment (so all packages can be set to the requirements.txt file settings)
+- Create a new virtual environment (so all packages can be set to the requirements.txt file settings)
 - Leave python version as default 
 - Untick create a main.py
 
@@ -56,8 +56,8 @@ cd ./wave-main/Wave_software
 ![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.7_Cd_WaveFolder.png)
 
 - Type **"pip install -r requirements.txt"**.
-- This could take up to 20-30 minutes depending on your own PC.
-- The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
+    * This could take up to 20-30 minutes depending on your own PC.
+    * The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
 
 ```python
 pip install -r requirements.txt
