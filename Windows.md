@@ -1,102 +1,93 @@
+The Windows Command Line is to only be used if you cannot run the exe or use PyCharm to install wave. If you need to try the exe file first, please [Click here](https://github.com/Cobine/Wave/wiki/Executable) to navigate to instructions on running the exe.
 
-
-## Downloading Wave from Github (for Python install)
-This set up is to be used if the .exe file will not install correctly. If the .exe file is available and can be run please use that.
-Please note Python will already need to be installed on your machine in order to run through the install steps in these instructions.
-
-**2.1 If you do not already have a study folder for the processing one will need creating.**
-- This should be at a level which you have permissions to work from.
-
-**2.2 Download Wave as a zip file:**
-- **Navigate to the Wave repository which is [here](https://drive.google.com/drive/folders/12FcOPGjtMrf67V2BTQ_n3jf6SBh_jD8e):** 
-- Right click on the folder name (pyqt-qui-template-master) & Click Download
-- This might automatically download into your Downloads folder if no location is asked for.
-
-**2.3 Place the downloaded zip folder into the study folder & Extract here.**
-- When extracting the zip make sure to move up a level rather than leaving anything too hidden within folders. 
-- Ideally this will leave all wave files within one folder in the study folder. 
-
-** At this point wave is ready to be set up using the command line. There are two sets of instructions below.**
-1. pycharm install [click here](https://github.com/Cobine/Wave/wiki/Setup/_edit#3-pycharm-install-for-wave)
-- This software makes it simple to create a virtual environment and navigate through the folders
-2. Widows Command line [click here](https://github.com/Cobine/Wave/wiki/Setup/_edit#4-windows-command-line-install-for-wave)
-- If no access to pycharm, the similar code can be used to within windows command line.
-
-
+**If you are comfortable using windows command line for the install please continue.**
 
 ***
 
-## 4. Windows Command Line install for Wave
+## Required Software
+In order to install wave the computer will need Python already installed. If it is not installed, please click the link below install Python. Make sure to to install the correct version for your operating system. 
+- [Python](https://www.python.org/downloads)
 
-**4.1 Navigate to the study folder that has the Wave program folder in**
+***
+
+## Downloading Wave
+- Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
+- Click "Code" and the "Download Zip"
+    * This should download Wave to your downloads folder
+- move the zip file to the main study folder
+- unzip the folder leaving it called "Wave-main"
+   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
+
+***
+
+## Windows Command Line install for Wave
+
+- Within Windows navigate to the study folder containing the previous download
 
 ![4.1_WndwCmdLine](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.1_WndwCmdLine.png)
 
-**4.2 Type cmd into the address bar and press enter**
-- This will open a cmd line at the study level folder (to save a lot of navigation)
+- Type cmd into the address bar and press enter
+    * This will open a command line at the study level folder
 
 ![4.2_WndwCmdLine_cmd](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.2_WndwCmdLine_cmd.png)
 
-**4.3 Create a python virtual environment**
-- In the command window type in **python -m venv env** and press enter
+- Type **python -m venv env** and press enter to create a python virtual environment
 
 ```python
 python -m venv env
 ```
 
-**4.4 Activate the virtual environment**
 - Change directory to the newly created environment folder (env)  
 
-```
+```python
 cd env
 ```
 
 - Once in type Scripts\activate to activate the virtual environment
+    * **(env)** will appear before the folder path in the window once activated
 
-```
+```python
 Scripts\activate
 ```
 
 ![4.3_VirtEnvironment](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.3_VirtEnvironment.png)
 
-- Once activated **(env)** will appear before the folder path in the window
 
 ![4.4_EnvWord](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.4_EnvWord.png)
 
-**4.5 Change directory to the downloaded Wave folder in the main study directory**
-- With the virtual environment being in the main study folder to change up a level and into the given Wave downloaded named folder type **cd ..\"_name of wave folder_"** and press enter
+- Change directory to the downloaded Wave-main folder
+    * As this has been placed within the main study folder (where the virtual environment has been set up), type **cd ..\wave-main\Wave_software"**
+    * Press enter
 
 ```
-cd ..\WaveExtract
+cd ..\wave-main\Wave_software
 ```
 
-**4.6 Install all the python packages to the virtual environment**
-- All packages needed are detailed in the requirements 
-- Type pip install –r requirements.txt
+- Install all the python packages to the virtual environment by typing **pip install –r requirements.txt**
+   * All packages needed are detailed in the requirements text file which was downloaded in the wave zip
+   * This should take up to 20-30 minutes to install the all the packages needed
 
 ```python
 pip install –r requirements.txt
 ```
 
--This should take between 20-30 minutes to install the all the packages needed
-
 ![4.6_requirementstxt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.6_requirementstxt.png)
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
 
-Move on to (link) for opening Wave.
+## Deactivating the virtual environment
 
-**4.7 once finished in the running Wave in the virtual environment navigate back to the environment folder and type **Scripts\deactivate** and press enter.**
-- env will then disappear from the beginning of the folder path
+- Once finished in the running Wave in the command line type **Scripts\deactivate** and press enter.
+   * env will then disappear from the beginning of the folder path
 
-```
+```python
 cd ..\env
 Scripts\deactivate
 ```
 
 ![deactivate virtual env](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.7_deactivate_env.png)
 
----
+
 
 ## 5. Mac OS Command Line install for Wave
 
