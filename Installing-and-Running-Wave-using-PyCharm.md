@@ -12,17 +12,15 @@ In order to install wave (wave Pycharm) the computer will need both Python and P
 - This should download Wave to your downloads folder
 - move the zip file to the study folder that needs processing
 - unzip the folder leaving it called "Wave-main"
+- Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
 
-#### Opening Pycharm
-- Click the link found on the desktop 
-
-#### Create new project 
-- Give it the folder path to the top level folder where Wave as extracted to
+## Setting up virtual environment using Pycharm
+- Open Pycharm
+- Create a new project passing it the top level folder path of the project
 
 ![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.1_PycharmProject.png)
 
-**3.3 Create a new environment**
-- Following the screenshot below all settings should be correct
+- Whilst creating the project make sure to follow the settings as shown in the image below (please note, your version of python my be different to that of the image).
 - This will inherit the location of the main folder
 - Make sure to create a new virtual environment (so all packages can be set to the requirements.txt file settings)
 - Leave python version as default 
