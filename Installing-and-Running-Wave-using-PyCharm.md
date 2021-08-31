@@ -28,38 +28,40 @@ In order to install wave (wave Pycharm) the computer will need both Python and P
 
 ![Pycharm settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.3_PycharmProjectSettings.png)
 
-**3.4 Once done click Create > Create from existing sources > This window**
+- Once done click "Create", then "create from existing sources" (may not be seen if brand new project) and choose "This window"
 - This will take a few minutes for all to be set up to complete
 
 ![Pycharm existing settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.4_PycharmExistingSource.png)
 
-**3.5 The Pycharm project should now be made and complete**
+- The new project is ready to run when the folder path can be seen on the left of Pycharm.
 
-**3.6 Click Terminal (button left hand corner). This will open the project folder which has just been specified.**
+## Installing Wave with Pycharm
+
+- Click Terminal (button left hand corner). This will open the project folder which has just been specified.
 
 ![Pycharm New Terminal](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.6_Pycharm_NewTerminal.png)
 
-**3.7 Change to the area the requirement file has been saved (cd “folder”).**
-- If the Wave folder has been saved in the main project folder it could be typed as "cd _wave folder_".
+- Change directory to the Wave_Software folder (which is found within wave-main folder)
 
 ```python
-cd wave_folder
+cd ./wave-main/Wave_software
 ```
-- Once typed in press enter
 
 ![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.7_Cd_WaveFolder.png)
 
-**3.8 Type pip install –r requirements.txt**
+- Type **"pip install -r requirements.txt"**.
+- This could take up to 20-30 minutes depending on your own PC.
+- The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
 
 ```python
 pip install -r requirements.txt
 ```
 
-- This could take up to 20-30 minutes depending on your own PC
-- The requirements file contains every package (including pampro) to be able to run Wave correctly. This is why the install can take a while to complete.
-
 ![Requirements.txt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.8_RequirementsTxt.png)
 
-**At this point everything that needs installing has been installed and should not need to be run again.**
+- Everything is complete when the original line ending with ">" can be seen.
+
+**At this point everything that needs installing has been installed and should not need to be run again for this project.**
+
 Move on to (link) for opening Wave.
 ***
