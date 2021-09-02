@@ -7,10 +7,14 @@ PyCharm is the chosen software within the MRC Epidemiology unit used for command
 - [Installing Wave with PyCharm](#installing-wave-with-pycharm)
 - [Running Wave from PyCharm](#running-wave-from-pycharm)
 
+***
+
 ## Required Software
 In order to install wave (wave PyCharm) the computer will need both Python and PyCharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
 - [Python](https://www.python.org/downloads)
 - [PyCharm - Community edition](https://www.jetbrains.com/pycharm/download/#section=windows)
+
+***
 
 ## Downloading Wave
 - Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
@@ -19,6 +23,8 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 - move the zip file to the study folder that needs processing
 - unzip the folder leaving it called "Wave-main"
    * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
+
+***
 
 ## Setting up virtual environment using PyCharm
 - Open PyCharm
@@ -40,6 +46,8 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 ![Pycharm existing settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject3.JPG)
 
 - The new project is ready to run when the folder path can be seen on the left of PyCharm.
+
+***
 
 ## Installing Wave with PyCharm
 
@@ -68,6 +76,8 @@ pip install -r requirements.txt
 - Everything is complete when the original line ending with ">" can be seen.
 
 **At this point everything that needs installing has been installed and should not need to be run again for this project.**
+
+***
 
 ## Running Wave from PyCharm
 
