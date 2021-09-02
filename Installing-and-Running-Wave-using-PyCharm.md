@@ -24,7 +24,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 - Open PyCharm
 - Create a new project passing it the top level folder path of the project
 
-![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.1_PycharmProject.png)
+![Creating new environment image](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject1_1.JPG)
 
 - Whilst creating the project make sure to follow the settings as shown in the image below (please note, your version of python my be different to that of the image).
 - This will inherit the location of the main folder
@@ -32,12 +32,12 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 - Leave python version as default 
 - Untick create a main.py
 
-![Pycharm settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.3_PycharmProjectSettings.png)
+![Pycharm settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject2.JPG)
 
 - Once done click "Create", then "create from existing sources" (may not be seen if brand new project) and choose "This window"
 - This will take a few minutes for all to be set up to complete
 
-![Pycharm existing settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.4_PycharmExistingSource.png)
+![Pycharm existing settings](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject3.JPG)
 
 - The new project is ready to run when the folder path can be seen on the left of PyCharm.
 
@@ -45,7 +45,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 
 - Click Terminal (button left hand corner). This will open the project folder which has just been specified.
 
-![Pycharm New Terminal](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.6_Pycharm_NewTerminal.png)
+![Pycharm New Terminal](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_NewProject4.jpg)
 
 - Change directory to the Wave_Software folder (which is found within wave-main folder)
 
@@ -53,7 +53,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 cd ./wave-main/Wave_software
 ```
 
-![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.7_Cd_WaveFolder.png)
+![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall1.JPG)
 
 - Type **"pip install -r requirements.txt"**.
     * This could take up to 20-30 minutes depending on your own PC.
@@ -63,7 +63,7 @@ cd ./wave-main/Wave_software
 pip install -r requirements.txt
 ```
 
-![Requirements.txt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/3.8_RequirementsTxt.png)
+![Requirements.txt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall2.JPG)
 
 - Everything is complete when the original line ending with ">" can be seen.
 
@@ -77,7 +77,7 @@ pip install -r requirements.txt
 python run.py
 ```
 
-![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_2.png)
+![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall3.JPG)
 
 - From this point, after 1-2 minutes, wave should open.
 - See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave
