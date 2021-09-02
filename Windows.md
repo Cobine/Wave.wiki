@@ -24,12 +24,12 @@ In order to install wave the computer will need Python already installed. If it 
 
 - Within Windows navigate to the study folder containing the previous download
 
-![4.1_WndwCmdLine](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.1_WndwCmdLine.png)
+![4.1_WndwCmdLine](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_Folder1.JPG)
 
 - Type cmd into the address bar and press enter
     * This will open a command line at the study level folder
 
-![4.2_WndwCmdLine_cmd](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.2_WndwCmdLine_cmd.png)
+![4.2_WndwCmdLine_cmd](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_Folder2.JPG)
 
 - Type **python -m venv env** and press enter to create a python virtual environment
 
@@ -37,11 +37,15 @@ In order to install wave the computer will need Python already installed. If it 
 python -m venv env
 ```
 
+![CreateVE](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env1.JPG)
+
 - Change directory to the newly created environment folder (env)  
 
 ```python
 cd env
 ```
+
+![ChaneToVE](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env2.JPG)
 
 - Once in type Scripts\activate to activate the virtual environment
     * **(env)** will appear before the folder path in the window once activated
@@ -50,10 +54,7 @@ cd env
 Scripts\activate
 ```
 
-![4.3_VirtEnvironment](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.3_VirtEnvironment.png)
-
-
-![4.4_EnvWord](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.4_EnvWord.png)
+![ActivateVE](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env3.JPG)
 
 - Change directory to the downloaded Wave-main folder
     * As this has been placed within the main study folder (where the virtual environment has been set up), type **cd ..\wave-main\Wave_software"**
@@ -63,6 +64,8 @@ Scripts\activate
 cd ..\wave-main\Wave_software
 ```
 
+![ChangeToWaveSoftware](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env5.JPG)
+
 - Install all the python packages to the virtual environment by typing **pip install –r requirements.txt**
    * All packages needed are detailed in the requirements text file which was downloaded in the wave zip
    * This should take up to 20-30 minutes to install the all the packages needed
@@ -71,18 +74,39 @@ cd ..\wave-main\Wave_software
 pip install –r requirements.txt
 ```
 
-![4.6_requirementstxt](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.6_requirementstxt.png)
+![InstallRequirements](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env6.JPG)
+
+- Once the line ending with the ">" re-appears Wave will be installed.
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
+
+***
+
+## Running Wave from Windows Command Line
+
+- Staying within the same folder, In the windows command line type _python run.py_ and press enter
+
+```python
+python run.py
+```
+![RunningWindowsWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_runpy.JPG)
+
+- From this point, after 1-2 minutes, wave should open.
+- See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave
+
+![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
+
+***
 
 ## Deactivating the virtual environment
 
 - Once finished in the running Wave in the command line, change directory back to the env folder and type **Scripts\deactivate** and press enter.
    * env will then disappear from the beginning of the folder path
+- Once the input line appears with (env) removed from the beginning you have deactivated the virtual environment.  
 
 ```python
-cd ..\env
+cd ..\..\env
 Scripts\deactivate
 ```
 
-![deactivate virtual env](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/4.7_deactivate_env.png)
+![deactivate virtual env](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_deactivate.JPG)
