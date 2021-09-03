@@ -158,16 +158,16 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) 
     
    
-- Cancelling a process     
-    * It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
+Cancelling a process     
+- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.1_Stop_Process.png)   
 
-    * Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.      
+- Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.      
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.2_Stop_Process.png)   
 
-    * The status will then appear as 'Cancelled' in the Progress column.   
+- The status will then appear as 'Cancelled' in the Progress column.   
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.3_Stop_Process.png)   
    
