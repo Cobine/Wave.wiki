@@ -94,7 +94,10 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0a_Additional_Settings_Homepage.png)   
-  
+
+- Naming the settings
+    * To give the new settings a name, click in the configuration box and Type the new settings name
+ 
 - Statistics  
    * **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
    * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
@@ -105,73 +108,96 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
 - Thresholds  
+    * The threshold are designed to split the processing into groups based off of the defined Lists. It will give a variable representing the proportion of time spend above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
+        + For example, it for the default first list, it will give the proportion of time spent about 1mg, 2mg, 3mg, 4mg and 5mg at it is working at increments of 1.
     * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
-- 6.4 Save changes and default to original settings**     - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
+**Save changes and default to original settings**  - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
 
-- **Save changes:** Save any changes made by clicking 'Save', 'Submit' and then 'OK' in the pop up window.     
+- **Save changes:** 
+    * Save any changes made by clicking 'Save', 'Submit' and then 'OK' in the pop up window.     
      
-- **Default settings:** To change the settings back to the default, use the drop down option in the 'Configuration' box to select 'Default'. Click 'Save', 'Submit' and then 'OK' in the pop up window.    
+- **Default settings:** 
+    * To change the settings back to the default, use the drop down option in the 'Configuration' box to select 'Default'. Click 'Save', 'Submit' and then 'OK' in the pop up window.    
    
 ***
    
 ## 7. Selecting files    
 Files to be processed can be selected by two methods;  
   
-**7.1 individually checking the box next to the file name and path**     
+- 7.1 individually checking the box next to the file name and path
+     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.0_Selecting_Files.png)   
   
-**7.2 clicking the 'Select all' button to select all of the files that have been loaded**    
+- Click the 'Select all' button to select all of the files that have been loaded
+    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.1_Selecting_Files.png)   
   
-**7.3 Use the 'Clear selection' button to remove all the selected files**     
+- Use the 'Clear selection' button to remove all the selected files
+     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
    
 ***
    
 ## 8. Processing files    
-**8.1 When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.**     
+- When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.     
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
   
-**8.2 Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'* or *'Complete'* in the progress column.**     
-**Pending:** the file is queued for processing  
-**Running:** the file is currently being processed  
-**Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
+- Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'*, *'Complete'* or *'Error'* in the progress column.**     
+    * **Pending:** the file is queued for processing  
+    * **Running:** the file is currently being processed  
+    * **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
+    * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
   
-**8.3 The status bar at the bottom of the status window summaries the current state of Wave. E.g. the number of files currently being processed by the software.**      
+- The status bar at the bottom of the status window summaries the current state of Wave. 
+    * E.g. the number of files currently being processed by the software.
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.1_Processing_Files.png) 
     
    
-**8.4 Cancelling a process**     
-- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
+- Cancelling a process     
+    * It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.1_Stop_Process.png)   
-- Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.      
+
+    * Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.      
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.2_Stop_Process.png)   
-- The status will then appear as 'Cancelled' in the Progress column.   
+
+    * The status will then appear as 'Cancelled' in the Progress column.   
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.3_Stop_Process.png)   
    
      
 **NOTE:** to add more data files, follow section '3. Loading Files' again and return to the 'Data' tab to confirm they have populated in the window.   
-   
+
+***
+ 
 ## 9. Data Dictionary  
   
-- A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data Dictionary’.  The following window will appear:   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0a_Data_Dictionary_Homepage.png)    
-- Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.    
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)  
+- A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data Dictionary’.  The following window will appear:
+   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0a_Data_Dictionary_Homepage.png)
+    
+- Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.
+    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)
+  
 - Use the ‘Filter syntax’ drop down box to sort by:   
-    - **Regular expression:** Regular expressions, also known as regexes or regex patterns, are essentially a tiny, highly specialized programming language. Using this language, you specify the rules for the set of possible strings that you want to match. You can extract information from any string data by searching through text to find what you need.  
-Example: 
-    - **Wildcard:** Use wildcard to locate a specific item when you can't remember exactly how it is spelled. Wildcards are special characters that can stand in for unknown characters.    
-Example: if the filter contains temp. and you specify to make the search case insensitive, the regular expression contains the wildcard (.) and repeat (*) special characters, indicating you want to find strings that start with temp followed by any string of characters. Messages containing either 'temperature' or 'temporary' are matched.
-    - **Fixed string:** Most filtering can be done with a fixed string, which uses the letters and characters to simply match themselves in the data dictionary.    
-Example: the fixed string 'test' will match the string 'test' exactly. You can enable a case-insensitive mode that would let this fixed string match Test or TEST as well. But this would not return testing.
+    * **Regular expression:** Regular expressions, also known as regexes or regex patterns, are essentially a tiny, highly specialized programming language. Using this language, you specify the rules for the set of possible strings that you want to match. You can extract information from any string data by searching through text to find what you need.  
+        + Example: 
+    * **Wildcard:** Use wildcard to locate a specific item when you can't remember exactly how it is spelled. Wildcards are special characters that can stand in for unknown characters.    
+        + Example: if the filter contains temp. and you specify to make the search case insensitive, the regular expression contains the wildcard (.) and repeat (*) special characters, indicating you want to find strings that start with temp followed by any string of characters. Messages containing either 'temperature' or 'temporary' are matched.
+    * **Fixed string:** Most filtering can be done with a fixed string, which uses the letters and characters to simply match themselves in the data dictionary.    
+        + Example: the fixed string 'test' will match the string 'test' exactly. You can enable a case-insensitive mode that would let this fixed string match Test or TEST as well. But this would not return testing.
          
-- Use the ‘Filter column’ drop down box to change between sorting by either ‘Variable’, ‘Example’ or ‘Description’.     
+- Use the ‘Filter column’ drop down box to change between sorting by either ‘Variable’, ‘Example’ or ‘Description’.  
+   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)    
     
-- Case sensitive filter and case sensitive sorting can be toggled on and off by checking and unchecking the boxes.   
+- Case sensitive filter and case sensitive sorting can be toggled on and off by checking and unchecking the boxes. 
+  
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.3_Data_Dictionary_CaseSensitive.png)
