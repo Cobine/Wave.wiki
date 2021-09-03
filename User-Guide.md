@@ -19,6 +19,8 @@ To open the software, double click the Wave.exe file.
 Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
   
 Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   
+
+***
    
 ## 2. Home Screen
 The home screen can be broken down into 3 sections:  
@@ -27,48 +29,69 @@ The home screen can be broken down into 3 sections:
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)
+
+***
   
 ## 3. Loading Files   
 Files can be loaded by two methods; 1) browsing that allows for single and multiple file selection (preferred method) and 2) entering the path and filename allowing single file selection.     
   
-**3.1 Browse (single and multiple file selection) -**     
+**Method 1: Browse (single and multiple file selection)**     
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.0_Loadfiles.png)   
 - Use the 'Browse' button to open a dialog box and select either one or multiple files so they appear in the 'File name:' box.  
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.1_Loadfiles.png)   
 - Click 'Open' to confirm the file selection. This will populate the file list under the Processing > Data tab.  
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/2.2_Loadfiles.png)   
   
-**3.2 Entering path and filename (single file selection) -**  
+**Method 2: Entering path and filename (single file selection)**  
 If you cannot browse for the data files, you can type the following in:   
-- Enter the full path, including filename, into the Data Files: dialog box and click submit.  
+- Enter the full path, including filename and extension (e.g. .cwa or .bin), into the Data Files: dialog box and click submit.  
 - This will populate the file under the Processing > Data tab. Only one file at a time may be accepted using this method.  
    
+***
   
 ## 4. Load Output folder    
-**4.1 Select the Output Folder browse button.**      
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png)   
-**4.2 Navigate to the desired folder and click 'Select folder'**      
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)    
-**4.3 This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit".**       
+- Select the Output Folder browse button.
+      
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.0_Output_Folder.png) 
+  
+- Navigate to the desired folder and click 'Select folder'
+ 
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.1_Output_Folder.png)  
+  
+- This will populate the bar at the top of the screen with the output folder. In order to save the folder as the output location click "Submit".
+       
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.2_Output_Folder_Head.png)   
-**4.4 A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.**      
+
+- A popup box will open to confirm the location. Ensure this is where you want to just double check the output location is correct.
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.3_Output_Folder_Confirm.png)    
-**4.5 The output folder will then appear at the bottom of the software, beneath the processing box**      
+
+- The output folder will then appear at the bottom of the software, beneath the processing box
+
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/3.4_Output_Folder_Bottom.png)   
+
+***   
    
-   
-##  5. Configuration   
-### 5.1 Monitor  
-- The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.  
-### 5.2 Resolution (in minutes)  
-- More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).  
-- Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.  
-### 5.3 Statistics  
-- Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
-- Use the scroll bar to view all statistics and checkboxes.
+##  5. Configuration
+There are three areas to the configuration part of Wave. They are: Monitor type, Output Resolution and Output Variables. Each can be edited as outlined below.   
+
+- **Monitor Type**
+   * The initial configuration is for Axivity, but this can toggled easily between to set the file type for processing.
+  
+- **Output Resolution (in minutes)**  
+    * More resolutions are supported and can be added by double clicking in the resolution box and typing the desired resolution for the output (in minutes).
+    * Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.
+  
+- **Output Variables**
+    * Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
+    * Use the scroll bar to view all statistics and checkboxes.
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
   
+***
   
 ## 6. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
@@ -96,6 +119,7 @@ The threshold categories can be edited by clicking and typing in the 'Start Poin
      
 - **Default settings:** To change the settings back to the default, use the drop down option in the 'Configuration' box to select 'Default'. Click 'Save', 'Submit' and then 'OK' in the pop up window.    
    
+***
    
 ## 7. Selecting files    
 Files to be processed can be selected by two methods;  
@@ -109,6 +133,7 @@ Files to be processed can be selected by two methods;
 **7.3 Use the 'Clear selection' button to remove all the selected files**     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/4.2_Selecting_Files.png)   
    
+***
    
 ## 8. Processing files    
 **8.1 When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing.**     
