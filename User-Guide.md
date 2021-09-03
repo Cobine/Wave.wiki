@@ -15,8 +15,8 @@
 ---
 
 ## 1. Opening the Software  
-To run, open the exe.   
-{LINK TO PAGE FOR OPENING SOFTWARE IN PYCHARM}   
+To open the software, double click the Wave.exe file.   
+Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
   
 Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   
    
@@ -127,9 +127,13 @@ Files to be processed can be selected by two methods;
     
    
 **8.4 Cancelling a process**     
-- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page. Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.   
+- It is possible to cancel the processing of files. In the 'Status' tab, click 'Stop' at the bottom of the Status page.    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.1_Stop_Process.png)   
+- Click 'Yes' to confirm you want to stop the processing. It may take a few seconds for the process to quit and update status in the page.      
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.2_Stop_Process.png)   
+- The status will then appear as 'Cancelled' in the Progress column.   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.4.3_Stop_Process.png)   
    
-{ADD SCREENSHOT WHEN HAVE THIS}    
      
 **NOTE:** to add more data files, follow section '3. Loading Files' again and return to the 'Data' tab to confirm they have populated in the window.   
    
