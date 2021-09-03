@@ -144,8 +144,8 @@ Files to be processed can be selected by two methods;
 - Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)  
 - Use the ‘Filter syntax’ drop down box to sort by:   
-    - **Regular expression:** Using regular expressions, you specify the rules for the set of possible strings that you want to match. You can extract information from any string data by searching through text to find what you need.   
-Example:
+    - **Regular expression:** Regular expressions, also known as regexes or regex patterns, are essentially a tiny, highly specialized programming language. Using this language, you specify the rules for the set of possible strings that you want to match. You can extract information from any string data by searching through text to find what you need.  
+Example: 
     - **Wildcard:** Use wildcard to locate a specific item when you can't remember exactly how it is spelled. Wildcards are special characters that can stand in for unknown characters.    
 Example: if the filter contains temp. and you specify to make the search case insensitive, the regular expression contains the wildcard (.) and repeat (*) special characters, indicating you want to find strings that start with temp followed by any string of characters. Messages containing either 'temperature' or 'temporary' are matched.
     - **Fixed string:** Most filtering can be done with a fixed string, which uses the letters and characters to simply match themselves in the data dictionary.    
