@@ -144,7 +144,11 @@ Files to be processed can be selected by two methods;
 - Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)  
 - Use the ‘Filter syntax’ drop down box to sort by:
-* > Wildcard: wildcard matches any single character
+    - **Regular expression:** regular expressions sort by more than two characters
+    - **Wildcard:** wildcard searching matches any single character
+    - **Fixed string:** 
          
 - Use the ‘Filter column’ drop down box to change between sorting by either ‘Variable’, ‘Example’ or ‘Description’.     
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)    
+    
+- Case sensitive filter and case sensitive sorting can be toggled on and off by checking and unchecking the boxes.   
