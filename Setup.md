@@ -10,7 +10,7 @@ The quickest way to start using Wave is to download the executable file for the 
 
 ### Installing Wave through PyCharm
 
-If you have difficulties running an exe file, an alternative is to use Pycharm to install and run Wave. This is the simplest way if not used to command line inputs. 
+If you have difficulties running an exe file, an alternative is to use Pycharm to install and run Wave. This is the simplest way if not familiar with command line inputs. 
 
 Please [Click Here](Installing-and-Running-Wave-using-PyCharm) to follow the instructions on how to install Wave using Pycharm. 
 
