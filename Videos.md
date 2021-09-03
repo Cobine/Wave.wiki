@@ -2,3 +2,5 @@
 - [Installing Wave](#installing)
 - [Using Wave](#using)
 
+## Installing Wave Video
+## Using Wave Video
