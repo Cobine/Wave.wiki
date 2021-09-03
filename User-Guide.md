@@ -143,7 +143,7 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)    
 - Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)  
-- Use the ‘Filter syntax’ drop down box to sort by:
+- Use the ‘Filter syntax’ drop down box to sort by: (PHILIP IS SENDING AS SOME WORDING FOR THIS - TO COMPLETE)
     - **Regular expression:** regular expressions sort by more than two characters
     - **Wildcard:** wildcard searching matches any single character
     - **Fixed string:** 
