@@ -1,16 +1,13 @@
 # User guide for Wave
-
-- [User guide for Wave](#user-guide-for-wave)
-    * [1. Opening the Software](#opening-the-software)
-    * [2. Home Screen](#home-screen)
-    * [3. Loading Files](#loading-files)
-    * [4. Load Output folder](#load-output-folder)
-    * [5. Configuration](#configuration)
-    * [6. Additional Settings](#additional-settings)
-    * [7. Selecting files](#selecting-files)
-    * [8. Processing files](#processing-files)
-    * [9. Data Dictionary](#data-dictionary)
-
+- [1. Opening the Software](#1-opening-the-software)
+- [2. Home Screen](#2-home-screen)
+- [3. Loading Files](#3-loading-files)
+- [4. Load Output folder](#4-load-output-folder)
+- [5. Configuration](#5-configuration)
+- [6. Additional Settings](#6-additional-settings)
+- [7. Selecting files](#7-selecting-files)
+- [8. Processing files](#8-processing-files)
+- [9. Data Dictionary](#9-data-dictionary)
 
 ---
 
@@ -86,8 +83,8 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * Resolutions can also be removed by double clicking on the specific resolution until you can type to remove the number of minutes.
   
 - **Output Variables**
-    * Statistics can be toggled with a checkbox if you wish to edit the statistics that are included in the output.    
-    * Use the scroll bar to view all statistics and checkboxes.
+    * These can be toggled with a checkbox if you wish to edit which variables are that are included in the output.    
+    * Use the scroll bar to view all options.
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
   
@@ -98,22 +95,19 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0a_Additional_Settings_Homepage.png)   
   
-### 6.1 Statistics  
-**Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
+- Statistics  
+   * **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
+   * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
-**Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
+- Plotting   
+    * Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
+    * Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
+    * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
-### 6.2 Plotting   
-  
-Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
-   
-Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
-Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
-  
-### 6.3 Thresholds  
-The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
+- Thresholds  
+    * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
-**6.4 Save changes and default to original settings**     - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
+- 6.4 Save changes and default to original settings**     - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
 
 - **Save changes:** Save any changes made by clicking 'Save', 'Submit' and then 'OK' in the pop up window.     
      
