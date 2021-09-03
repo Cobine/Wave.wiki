@@ -5,14 +5,14 @@ The Windows Command Line is to only be used if you cannot run the exe or use PyC
 ***
 
 ## Required Software
-In order to install wave the computer will need Python already installed. If it is not installed, please click the link below install Python. Make sure to to install the correct version for your operating system. 
+In order to install wave, the computer will need Python already installed. If it is not installed, please click the link below to install Python. Make sure to install the correct version for your operating system. 
 - [Python](https://www.python.org/downloads)
 
 ***
 
 ## Downloading Wave
 - Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
-- Click "Code" and the "Download Zip"
+- Click "Code" (in green) and the "Download Zip"
     * This should download Wave to your downloads folder
 - move the zip file to the main study folder
 - unzip the folder leaving it called "Wave-main"
