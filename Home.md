@@ -32,7 +32,7 @@ The quickest way of getting started with Wave is by downloading the latest [rele
 - [Releases](https://github.com/Cobine/Wave/releases)
 - [User Guide](Basics)
 - [Example Files](Examples)
-- [Videos](Video)
+- [Videos](Videos)
 
 
 ## Help & Community 
