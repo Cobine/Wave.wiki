@@ -73,7 +73,7 @@ If you cannot browse for the data files, you can type the following in:
 ## 6. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0_Additional_Settings_Homepage.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0a_Additional_Settings_Homepage.png)   
   
 ### 6.1 Statistics  
 **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
@@ -88,13 +88,13 @@ Additional epochs at which the plots are outputted can be added by double clicki
 Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
 ### 6.3 Thresholds  
-The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes.    
+The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
-**6.4 Save changes and default to original settings**     
+**6.4 Save changes and default to original settings**     - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
 
-- **Save changes:** Save any changes made by clicking 'Submit' and then 'OK' in the pop up window.     
+- **Save changes:** Save any changes made by clicking 'Save', 'Submit' and then 'OK' in the pop up window.     
      
-- **Default settings:** To change the settings back to the default, click 'Default', 'Submit' and then 'OK' in the pop up window.    
+- **Default settings:** To change the settings back to the default, use the drop down option in the 'Configuration' box to select 'Default'. Click 'Save', 'Submit' and then 'OK' in the pop up window.    
    
    
 ## 7. Selecting files    
@@ -152,3 +152,4 @@ Files to be processed can be selected by two methods;
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.2_Data_Dictionary_Filter.png)    
     
 - Case sensitive filter and case sensitive sorting can be toggled on and off by checking and unchecking the boxes.   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.3_Data_Dictionary_CaseSensitive.png)
