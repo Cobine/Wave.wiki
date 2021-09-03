@@ -140,7 +140,7 @@ Files to be processed can be selected by two methods;
 ## 9. Data Dictionary  
   
 - A data dictionary for the outputted variables can be viewed by selecting ‘View’ and ‘Data Dictionary’.  The following window will appear:   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0_Data_Dictionary_Homepage.png)    
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.0a_Data_Dictionary_Homepage.png)    
 - Use the ‘Filter pattern’ box to type and search through variable names, variable examples or variable descriptions.    
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/8.1_Data_Dictionary_Filter.png)  
 - Use the ‘Filter syntax’ drop down box to sort by: (PHILIP IS SENDING AS SOME WORDING FOR THIS - TO COMPLETE)
