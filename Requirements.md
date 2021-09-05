@@ -1,11 +1,15 @@
 # Requirements
 
-- [Operating System Requirements](#operating-system-requirements)   
-- [Performance](#performance)    
-   
-## 1. Operating System Requirements  
+- [Operating System Requirements](#operating-system-requirements)  
+- [System Specifications](#system-specifications)    
+    
+## Operating System Requirements  
 
 Wave has been built 
 
-## 2. Performance 
+## System Specifications
+
+The minimum suggested requirements for using Wave are:
+
+- 4GB RAM
 
