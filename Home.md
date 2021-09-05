@@ -23,7 +23,7 @@ The quickest way of getting started with Wave is by downloading the latest [rele
    
 ## Requirements  
    
-- [Operating System](IT-Requirements)   
+- [Operating System](Requirements)   
 - [Performance](Performance)   
       
 ## Resources
