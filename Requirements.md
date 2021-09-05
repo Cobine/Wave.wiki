@@ -12,4 +12,4 @@ Wave has been built
 The minimum suggested requirements for using Wave are:
 
 - 4GB RAM
-
+- 2GB hard drive space
