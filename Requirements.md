@@ -1,4 +1,4 @@
-# IT Requirements & Performance of Wave
+# Requirements
 
 - [Operating System Requirements](#operating-system-requirements)   
 - [Performance](#performance)    
