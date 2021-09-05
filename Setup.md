@@ -1,10 +1,12 @@
 ## Overview
 
-There are several options for using wave
+You can install Wave on many operating systems or build it yourself. Please see below for all the different ways to install Wave.
+
+If you have problems with the packages or repositories please report them at x.
 
 ## Executable
 
-The quickest way to start using Wave is to download the executable file for the Wave Python Library. [Executable](Executable)
+Download the latest executable file for the Wave Python Library from [Executable](Executable) and run it from anywhere you want. There is no installation required with this method.
 
 ## Command Line
 
