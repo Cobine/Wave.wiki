@@ -90,6 +90,6 @@ python run.py
 ![RunWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall3.JPG)
 
 - From this point, after 1-2 minutes, wave should open.
-- See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave
+- See [User Guide](https://github.com/Cobine/Wave/wiki/User-Guide) on how to run wave
 
 ![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
