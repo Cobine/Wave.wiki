@@ -1,13 +1,13 @@
-# User guide for Wave
-- [1. Opening the Software](#1-opening-the-software)
-- [2. Home Screen](#2-home-screen)
-- [3. Loading Files](#3-loading-files)
-- [4. Load Output folder](#4-load-output-folder)
-- [5. Configuration](#5-configuration)
-- [6. Additional Settings](#6-additional-settings)
-- [7. Selecting files](#7-selecting-files)
-- [8. Processing files](#8-processing-files)
-- [9. Data Dictionary](#9-data-dictionary)
+- [User guide for Wave](#user-guide-for-wave)
+  * [1. Opening the Software](#1-opening-the-software)
+  * [2. Home Screen](#2-home-screen)
+  * [3. Loading Files](#3-loading-files)
+  * [4. Load Output folder](#4-load-output-folder)
+  * [5. Configuration](#5-configuration)
+  * [6. Additional Settings](#6-additional-settings)
+  * [7. Selecting files](#7-selecting-files)
+  * [8. Processing files](#8-processing-files)
+  * [9. Data Dictionary](#9-data-dictionary)
 
 ---
 
