@@ -92,7 +92,7 @@ python run.py
 ![RunningWindowsWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_runpy.JPG)
 
 - From this point, after 1-2 minutes, wave should open.
-- See [General User Guide: Basics](https://gitlab.mrc-epid.cam.ac.uk/PATT/development/wap/-/wikis/Basics) on how to run wave
+- See [User Guide](https://github.com/Cobine/Wave/wiki/Setup) on how to run wave
 
 ![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
 
