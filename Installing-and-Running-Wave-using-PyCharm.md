@@ -10,7 +10,7 @@ PyCharm is the chosen software within the MRC Epidemiology unit used for command
 ***
 
 ## Required Software
-In order to install wave (wave PyCharm) the computer will need both Python and PyCharm (community - free edition) already installed. If they are not installed, please click the links below install them. Make sure to to install the correct version for your operating system. 
+In order to install wave (wave PyCharm) the computer will need both Python and PyCharm (community - free edition) already installed. If they are not installed, please click the links below to install them. Make sure to install the correct version for your operating system. 
 - [Python](https://www.python.org/downloads)
 - [PyCharm - Community edition](https://www.jetbrains.com/pycharm/download/#section=windows)
 
@@ -18,7 +18,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 
 ## Downloading Wave
 - Navigate to the Wave main page on Github [Click Here](https://github.com/Cobine/Wave)
-- Click "Code" and the "Download Zip"
+- Click "Code" (in green) and the "Download Zip"
     * This should download Wave to your downloads folder
 - move the zip file to the study folder that needs processing
 - unzip the folder leaving it called "Wave-main"
