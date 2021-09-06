@@ -1,4 +1,4 @@
-The Windows Command Line is to only be used if you cannot run the exe or use PyCharm to install wave. If you need to try the exe file first, please [Click here](https://github.com/Cobine/Wave/wiki/Executable) to navigate to instructions on running the exe.
+The Windows Command Line is to only be used if you cannot run the exe or use PyCharm to install wave. If you need to try the exe file first, please [Click here](https://github.com/Cobine/Wave/wiki/Setup) to navigate to instructions on running the exe.
 
 **If you are comfortable using windows command line for the install please continue.**
 
