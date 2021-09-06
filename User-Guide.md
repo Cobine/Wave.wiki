@@ -95,21 +95,21 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0a_Additional_Settings_Homepage.png)   
 
-- Naming the settings
+- **Naming the settings**
     * To give the new settings a name, click in the configuration box and Type the new settings name
  
-- Statistics  
+- **Statistics**  
    * **Processing Epoch (seconds):** The epoch at which the raw data is processed can be edited by clicking and typing in the 'Processing Epoch' box.
    * **Noise Cutoff (milli-g):** The threshold set for still bout detection can be edited by clicking and typing in the 'Noise Cutoff' box.  
   
-- Plotting   
+- **Plotting**   
     * Plotting can be switched on and off by toggling between 'Enabled' (to output plots) and 'Disabled' (to stop outputting plots).  
     * Additional epochs at which the plots are outputted can be added by double clicking in the 'Epoch' box and typing the desired epoch (in minutes).  
     * Plotting epochs can also be removed by double clicking on the specific epoch until you can type to remove the number of minutes.  
   
-- Thresholds  
-    * The threshold are designed to split the processing into groups based off of the defined Lists. It will give a variable representing the proportion of time spend above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
-        + For example, it for the default first list, it will give the proportion of time spent about 1mg, 2mg, 3mg, 4mg and 5mg at it is working at increments of 1.
+- **Thresholds**  
+    * The thresholds are designed to split the processing into groups based on the defined Lists. It will give a variable representing the proportion of time spend above the Start point, then produce a variable for each increment until it reaches the Stop Point. 
+        + For example, for the default first list, it will give the proportion of time spent above 1mg, 2mg, 3mg, 4mg and 5mg as it is working at increments of 1.
     * The threshold categories can be edited by clicking and typing in the 'Start Point', 'End Point' and 'Increment' boxes or alternatively, using the up and down arrows to alter the numbers.     
     
 **Save changes and default to original settings**  - (NEED TO CHECK THIS SECTION IS CORRECT BUT NOT HAD THE VERSION WITH SETTINGS ENABLED)
