@@ -61,7 +61,7 @@ Scripts\activate
     * Press enter
 
 ```
-cd ..\wave-main\Wave_software
+cd ..\wave-main\Wave_Software
 ```
 
 ![ChangeToWaveSoftware](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env5.JPG)
