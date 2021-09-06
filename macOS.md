@@ -92,7 +92,7 @@ pip install –r requirements.txt
 python run.py
 ```
 
-![RunningMacWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_RunWave.JPG)
+![RunningMacWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_RunWave.png)
 
 - From this point, after 1-2 minutes, wave should open.
 - See [User Guide](https://github.com/Cobine/Wave/wiki/Setup) on how to run wave
