@@ -1,4 +1,4 @@
-- [User guide for Wave](#user-guide-for-wave)
+# [User guide for Wave](#user-guide-for-wave)
   * [1. Opening the Software](#1-opening-the-software)
   * [2. Home Screen](#2-home-screen)
   * [3. Loading Files](#3-loading-files)
