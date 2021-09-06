@@ -148,9 +148,12 @@ Files to be processed can be selected by two methods;
     * **Pending:** the file is queued for processing  
     * **Running:** the file is currently being processed  
     * **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
-    * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.
-
+    * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.   
+   
+- The folderpath of the data file and output results folder will be displayed. The folderpath can be copied and pasted should you wish to use this method to navigate to the output folder for example.  
+   
 ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1a_Processing_Files.png)   
+
   
 - The status bar at the bottom of the status window summaries the current state of Wave. 
     * E.g. the number of files currently being processed by the software.
