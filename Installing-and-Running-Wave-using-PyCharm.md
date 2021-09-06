@@ -58,7 +58,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
 - Change directory to the Wave_Software folder (which is found within wave-main folder)
 
 ```python
-cd ./wave-main/Wave_software
+cd ./wave-main/Wave_Software
 ```
 
 ![Wave Folder](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/PyCharm_WaveInstall1.JPG)
