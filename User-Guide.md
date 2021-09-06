@@ -12,7 +12,7 @@
 ---
 
 ## 1. Opening the Software  
-To open the software, double click the Wave.exe file.   
+To open the software, double click the Wave.exe file if downloaded from [here](https://github.com/Cobine/Wave/releases).  
 Alternatively, to install and run Wave using Pycharm, click [here](https://github.com/Cobine/Wave/wiki/Installing-and-Running-Wave-using-PyCharm) for instructions. 
   
 Once the software is open for the first time, it is advised to run a test file to check the software is working on your machine. Please see information on the [Example files](https://github.com/Cobine/Wave/wiki/Examples) page to download the test files.   
@@ -25,7 +25,7 @@ The home screen can be broken down into 3 sections:
 **2. Configuration:** section to toggle between file types and edit the settings for the results  
 **3. Processing:** section to display the loaded files, select files, submit the processing and display the status of processing files  
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0_WaveHomeScreen.png)
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/1.0a_WaveHomeScreen.png)
 
 ***
   
@@ -86,7 +86,7 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
     * These can be toggled with a checkbox if you wish to edit which variables are that are included in the output.    
     * Use the scroll bar to view all options.
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0_Settings_Statistics.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/6.0a_Settings_Statistics.png)   
   
 ***
   
@@ -142,7 +142,7 @@ Files to be processed can be selected by two methods;
 ## 8. Processing files    
 - When the files to process have been selected, and results folder confirmed, select 'Submit' at the bottom of the page to start the processing and 'OK' in the pop up window.     
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.0_Processing_Files.png) ![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.2.3_Processing_Files.png)
   
 - Click on the 'Status' tab to check the progress of the processing. The file(s) will display as *'Pending'*, *'Running'*, *'Complete'* or *'Error'* in the progress column.**     
     * **Pending:** the file is queued for processing  
@@ -150,7 +150,7 @@ Files to be processed can be selected by two methods;
     * **Complete:** the file has finished processing and any outputs will be in the folder displayed under the 'Output' column.  
     * **Error:** the file has ran into an error whilst processing. The software will move onto the next file.
 
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1_Processing_Files.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/5.1a_Processing_Files.png)   
   
 - The status bar at the bottom of the status window summaries the current state of Wave. 
     * E.g. the number of files currently being processed by the software.
