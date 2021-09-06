@@ -16,7 +16,7 @@ In order to install wave, the computer will need Python already installed. If it
     * This should download Wave to your downloads folder
 - move the zip file to the main study folder
 - unzip the folder leaving it called "Wave-main"
-   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
+   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions are for just one level of subfolders)
 
 ***
 
