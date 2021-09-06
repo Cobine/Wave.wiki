@@ -57,7 +57,7 @@ Scripts\activate
 ![ActivateVE](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_env3.JPG)
 
 - Change directory to the downloaded Wave-main folder
-    * As this has been placed within the main study folder (where the virtual environment has been set up), type **cd ..\wave-main\Wave_software"**
+    * As this has been placed within the main study folder (where the virtual environment has been set up), type **cd ..\wave-main\Wave_Software"**
     * Press enter
 
 ```
