@@ -39,14 +39,20 @@ In order to install wave, the computer will need Python already installed. If it
 pip install virtualenv
 ```
 
+![MacVEInstall](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_PipVEInstall.png)
+
 ```python
 sudo pip3 install --upgrade pip
 ```
+
+![MacSudoPip](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_SudoPipInstall.png)
 
 - Create a virtual environment by typing "virtualenv venv" and pressing enter
 ```python
 virtualenv venv
 ```
+
+![MacVECreate](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_CreateVE.png)
 
 - activate the virtual environment by typing "source venv/bin/activate" and pressing enter
 ```python
@@ -54,6 +60,7 @@ source venv/bin/activate
 ```
 - This will display (venv) before the next entry line
 
+![MacVEActivate](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_ActivateVE.png)
 
 - Change directory to the downloaded Wave folder in the main study directory
     * If following these instructions this should you should already be in the main study folder so can run the line "cd Wave-main/Wave_Software"
@@ -62,15 +69,16 @@ source venv/bin/activate
 cd Wave-main/Wave_Software
 ```
 
-- All packages needed are noted withing a requirements text file that was downloaded in the wave folders. To install these packages type "pip install –r requirements.txt"
+![MacCdToSoftware](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_CdToSoftware.png)
+
+- All packages needed are noted within a requirements text file that was downloaded in the wave folders. To install these packages type "pip install –r requirements.txt"
+    * This could take up to 20-30 minutes to install the all the packages needed
 
 ```python
 pip install –r requirements.txt
 ```
 
--This should take between 20-30 minutes to install the all the packages needed
-
-_**REQUIREMENTS SCREENSHOT**_
+![MacInstallRequirments](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_PipInstallRequirements.png)
 
 - Once the line ending with the ">" re-appears Wave will be installed.
 
@@ -84,12 +92,12 @@ _**REQUIREMENTS SCREENSHOT**_
 python run.py
 ```
 
-![RunningWindowsWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/WIN_runpy.JPG)
+![RunningMacWave](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_RunWave.JPG)
 
 - From this point, after 1-2 minutes, wave should open.
 - See [User Guide](https://github.com/Cobine/Wave/wiki/Setup) on how to run wave
 
-![WaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/RunWave_4.png)
+![MacWaveHomeScreen](https://github.com/Cobine/Wave/blob/main/Images/SetUp_Images/Mac_WaveSoftware.png)
 
 ***
 
