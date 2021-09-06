@@ -2,6 +2,12 @@ The MacOS Command Line is to only be used if you cannot run the exe or use PyCha
 
 **If you are comfortable using MacOS command line for the install please continue.**
 
+- [Required Software](#required-software)
+- [Downloading Wave](#downloading-wave)
+- [MacOS Command Line install for Wave](#macos-command-line-install-for-wave)
+- [Running Wave from MacOS Command Line](#running-wave-from-macos-command-line)
+- [Deactivating the virtual environment](#deactivating-the-virtual-environment)
+
 ***
 
 ## Required Software
@@ -83,6 +89,8 @@ pip install –r requirements.txt
 - Once the line ending with the ">" re-appears Wave will be installed.
 
 **At this point everything that needs installing has been installed and should not need to be run again.**
+
+*** 
 
 ## Running Wave from MacOS Command Line
 
