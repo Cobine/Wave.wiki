@@ -93,7 +93,7 @@ There are three areas to the configuration part of Wave. They are: Monitor type,
 ## 6. Additional Settings    
 - To edit additional settings, click 'View' at the top of the page and 'Settings'.  The following settings window will open:  
   
-![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0a_Additional_Settings_Homepage.png)   
+![](https://github.com/Cobine/Wave/blob/main/Images/Basic_User_Screenshots/7.0b_Additional_Settings_Homepage.png)   
 
 - **Naming the settings**
     * To give the new settings a name, click in the configuration box and Type the new settings name
