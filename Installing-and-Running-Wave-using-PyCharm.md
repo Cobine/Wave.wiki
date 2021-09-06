@@ -22,7 +22,7 @@ In order to install wave (wave PyCharm) the computer will need both Python and P
     * This should download Wave to your downloads folder
 - move the zip file to the study folder that needs processing
 - unzip the folder leaving it called "Wave-main"
-   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions to be followed for just one level of subfolders)
+   * Make sure when unzipping it does not leave a further "wave-main" folder as a sub folder (as the rest of the instructions are for just one level of subfolders)
 
 ***
 
