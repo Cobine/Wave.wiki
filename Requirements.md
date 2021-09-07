@@ -12,8 +12,12 @@ Wave has been built
 
 The minimum suggested requirements for using Wave are:
 
-- 4GB RAM
-- 2GB hard drive space
+- Operating System
+  * Windows 10, Windows 7
+- RAM
+  * 4 GB minimum, 8 GB recommended
+- Storage
+  * 1 GB minimum, 2 GB recommended
 
 ## Tips
 - The specifications should be adequate for file sizes up to 7 days, recording at 100Hz. 
