@@ -2,7 +2,6 @@
 ## Table of Contents
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [IT Requirements & Performance](#it-requirements)
 - [Resources](#resources)
   * [Setup](Setup)
   * [Releases](https://github.com/Cobine/Wave/releases)
