@@ -1,12 +1,9 @@
 # Requirements
 
-- [Operating System Requirements](#operating-system-requirements)  
 - [System Specifications](#system-specifications)
-- [File Sizes](#file-sizes)    
-    
-## Operating System Requirements  
-
-Wave has been built 
+- [Tips](#tips)    
+  *[Windows](#windows)
+  *[Linux](#linux)    
 
 ## System Specifications
 
@@ -34,7 +31,7 @@ The minimum suggested requirements for using Wave are:
 - If you have followed the above but are still having problems then an alternative is to increase the virtual memory of your machine. Note that you need administrator privileges on your machine to do this. Virtual memory, also known as the swap file, uses part of your hard drive to effectively expand your RAM, allowing you to run more programs than it could otherwise handle. Microsoft recommends that you set virtual memory to be no less than 1.5 times and no more than 3 times the amount of RAM on your computer. 
   * [Virtual Memory Guide](https://www.windowscentral.com/how-change-virtual-memory-size-windows-10?amp)
 
-### Mac
+### MacOS
 
 ### Linux
 
