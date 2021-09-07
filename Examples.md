@@ -3,8 +3,8 @@
 Example files can be downloaded from the examples [folder](https://github.com/Cobine/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/Cobine/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/Cobine/Wave/wiki/User-Guide).
 
   * [Axivity Test File 1](#Axivity-Test-File-1)
-  * [2. Test File 2 (CWA)](#test2)
-  * [3. Test File 3 (CWA)](#test3)
+  * [Axivity Test File 2](#test2)
+  * [Axivity Test File 3](#test3)
   * [4. Test File 4 (BIN)](#test4)
   * [5. Test File 5 (BIN)](#test3)
   * [6. Test File 6 (BIN)](#test3)
@@ -19,9 +19,12 @@ Shows x
 ### Axivity Test File 3
 Shows y
   
-### 4. Test File 4 (BIN)  
+### GENEActiv Test File 1
+Shows x 
   
-### 5. Test File 5 (BIN)  
+### GENEActiv Test File 2
+Shows x 
   
-### 6. Test File 6 (BIN)  
+### GENEActiv Test File 3
+Shows x 
   
