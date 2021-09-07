@@ -3,7 +3,7 @@
 Example files can be downloaded from the examples [folder](https://github.com/Cobine/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/Cobine/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/Cobine/Wave/wiki/User-Guide).
 
 - [Example Files](#example-files)
-  * [1. Test File 1 (CWA)](#test1)
+  * [Axivity Test File 1](#Axivity-Test-File-1)
   * [2. Test File 2 (CWA)](#test2)
   * [3. Test File 3 (CWA)](#test3)
   * [4. Test File 4 (BIN)](#test4)
