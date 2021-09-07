@@ -5,9 +5,9 @@ Example files can be downloaded from the examples [folder](https://github.com/Co
   * [Axivity Test File 1](#Axivity-Test-File-1)
   * [Axivity Test File 2](#Axivity-Test-File-2)
   * [Axivity Test File 3](#Axivity-Test-File-3)
-  * [GENEActiv Test File 1](GENEActiv-Test-File-1)
-  * [GENEActiv Test File 2](GENEActiv-Test-File-2)
-  * [GENEActiv Test File 3](GENEActiv-Test-File-3)
+  * [GENEActiv Test File 1](#GENEActiv-Test-File-1)
+  * [GENEActiv Test File 2](#GENEActiv-Test-File-2)
+  * [GENEActiv Test File 3](#GENEActiv-Test-File-3)
 
 ### Axivity Test File 1     
 An Axivity file with roughly 10 minutes of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
