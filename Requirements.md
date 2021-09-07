@@ -2,8 +2,10 @@
 
 - [System Specifications](#system-specifications)
 - [Tips](#tips)    
-  *[Windows](#windows)
-  *[Linux](#linux)    
+  * [Windows](#windows)
+  * [MacOS](#macos)  
+  * [Linux](#linux)    
+
 
 ## System Specifications
 
