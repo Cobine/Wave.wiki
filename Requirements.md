@@ -17,7 +17,7 @@ The minimum suggested requirements for using Wave are:
 
 ## Tips
 - The specifications should be adequate for file sizes up to 7 days, recording at 100Hz. 
-- Whilst the above mentioned system specifications will suit the majority of processing needs, the larger the file, the more available resources are needed. If you find that the software is showing an error message when processing larger files it could be related to a lack of available memory. The first thing you should try if you are experiencing problems is closing other applications. You can check how much memory is being utilised by all active and background applications. Please see the relevant sections below for your operating system.
+- Whilst the above mentioned system specifications will suit the majority of processing needs, the larger the file, the more available resources are needed. If you find that the software is showing an error message when processing larger files it could be related to a lack of available memory. Please see the relevant sections below for your operating system.
 
 ### Windows
 
