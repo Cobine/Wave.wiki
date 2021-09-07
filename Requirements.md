@@ -27,6 +27,7 @@ The minimum suggested requirements for using Wave are:
 
 - This might be possible by closing other programs, however if this does not work, please check out the link below outlining how to free up virtual memory:
     * [Virtual Memory Guide](https://www.windowscentral.com/how-change-virtual-memory-size-windows-10?amp)
+    * [Closing applications with Task Manager](https://www.windowscentral.com/how-identify-and-terminate-high-resource-processes-using-task-manager-windows-10)
 
 ### Mac
 
