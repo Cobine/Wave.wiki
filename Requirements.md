@@ -18,9 +18,9 @@ The minimum suggested requirements for using Wave are:
 ## Tips
 - The specifications should be adequate for file sizes up to 7 days, recording at 100Hz. 
 - Whilst the above mentioned system specifications will suit the majority of processing needs, the larger the file, the more available resources are needed. If you find that the software is showing an error message when processing larger files it could be related to a lack of available memory. The first thing you should try if you are experiencing problems is closing extra additional applications. You can check how much memory is being utilised by other programmes.
-* Windows
-* Mac
-* Linux
+ * Windows
+ * Mac
+ * Linux
 - Virtual memory, also known as the swap file, uses part of your hard drive to effectively expand your RAM, allowing you to run more programs than it could otherwise handle. Microsoft recommends that you set virtual memory to be no less than 1.5 times and no more than 3 times the amount of RAM on your computer. 
 
 - If processing multiple files of 14 days at 100Hz, Wave might need more memory to be made available. 
