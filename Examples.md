@@ -11,7 +11,7 @@ Example files can be downloaded from the examples [folder](https://github.com/Co
   * [6. Test File 6 (BIN)](#test3)
 
 ### Axivity Test File 1     
-An Axivity file with roughly 10 minutes of wear time. The Axivity test file should be downloaded and processed after installing Wave to check the software is working on your machine.
+An Axivity file with roughly 10 minutes of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
 - [Download](https://github.com/Cobine/Wave/blob/main/Example_Files/test.cwa?raw=true)   
     
 ### Axivity Test File 2
