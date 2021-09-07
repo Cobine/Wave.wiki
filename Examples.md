@@ -1,6 +1,6 @@
 ## Example files for Wave
 
-Example files can be downloaded from this [repository](https://github.com/Cobine/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/Cobine/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/Cobine/Wave/wiki/User-Guide).
+Example files can be downloaded from the examples [folder](https://github.com/Cobine/Wave/tree/main/Example_Files) and processed using Wave once the software has been installed. Please see the [Setup guide](https://github.com/Cobine/Wave/wiki/Setup) for instructions on how to install Wave. Instructions on how to process files can be found [here](https://github.com/Cobine/Wave/wiki/User-Guide).
 
 - [Example Files](#example-files)
   * [1. Test File 1 (CWA)](#test1)
