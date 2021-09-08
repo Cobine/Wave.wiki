@@ -50,9 +50,6 @@ The minimum suggested requirements for using Wave are:
 - If there does not seem to be enough memory available to process the larger files, increasing the virtual memory may help to do this.
     * [Increase Linux Virtual Memory](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux)
 
-{newwindow:https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux}Increase Linux Virtual Memory{newwindow}
-
 [Increase Linux Virtual Memory](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux){:target="_blank"}
 
-<a href="https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux" target="_blank">external link</a>
 
