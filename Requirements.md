@@ -51,5 +51,5 @@ The minimum suggested requirements for using Wave are:
     * [Increase Linux Virtual Memory](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux)
 
 {newwindow:https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux}Increase Linux Virtual Memory{newwindow}
-
+[Increase Linux Virtual Memory](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux){:target="_blank"}
 
