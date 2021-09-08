@@ -48,7 +48,8 @@ The minimum suggested requirements for using Wave are:
 - Wave utilises RAM to handle large arrays whilst processing accelerometry data, particularly during the calibration stage. When running larger files, such as 14 day files, it is recommended to free up as much memory as possible. You can do this by monitoring the memory usage by following the steps in the link below:
     * [Monitoring memory usage Linux](https://phoenixnap.com/kb/linux-commands-check-memory-usage)
 - If there does not seem to be enough memory available to process the larger files, increasing the virtual memory may help to do this.
-    * [Increase Linux Virtual Memoryy](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux)
+    * [Increase Linux Virtual Memory](https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux)
 
+{newwindow:https://www.techwalla.com/articles/how-to-increase-virtual-memory-in-linux}Increase Linux Virtual Memory{newwindow}
 
 
