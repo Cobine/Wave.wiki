@@ -19,6 +19,8 @@ The minimum suggested requirements for using Wave are:
   * 4 GB
 - Storage
   * 1 GB
+- Screen Resolution
+  * Minimum 1024 x 768
 
 ## Tips
 - The specifications should be adequate for file sizes up to 7 days, recording at 100Hz. 
