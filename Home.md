@@ -3,6 +3,7 @@
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
 - [Resources](#resources)
+  * [Requirements](Requirements)
   * [Setup](Setup)
   * [Releases](https://github.com/Cobine/Wave/releases)
   * [User Guide](https://github.com/Cobine/Wave/wiki/User-Guide/)
