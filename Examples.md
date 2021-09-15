@@ -10,14 +10,16 @@ Example files can be downloaded from the examples [folder](https://github.com/Co
   * [GENEActiv Test File 3](#GENEActiv-Test-File-3)
 
 ### Axivity Test File 1     
-An Axivity file with roughly 10 minutes of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
-- [Download](https://github.com/Cobine/Wave/blob/main/Example_Files/test.cwa?raw=true)   
+An Axivity .cwa file with roughly 40 minutes of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
+- [Download](https://github.com/Cobine/Wave/blob/main/Example_Files/EXAMPLE_AX3_01.cwa?raw=true)   
     
 ### Axivity Test File 2
-Shows x 
+An Axivity .cwa file with 1 hour of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
+- [Download](https://github.com/Cobine/Wave/blob/main/Example_Files/EXAMPLE_AX3_02.cwa?raw=true)   
   
 ### Axivity Test File 3
-Shows y
+An Axivity .cwa file with 2 hours of wear time. This test file is recommend to be downloaded and processed, after installing Wave, to check the software is working on your machine.
+- [Download](https://github.com/Cobine/Wave/blob/main/Example_Files/EXAMPLE_AX3_03.cwa?raw=true)   
   
 ### GENEActiv Test File 1
 Shows x 
